@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MineServer: crea tu servidor de Minecraft gratis en tu PC, con launcher incluido</title>
+  <meta name="description" content="Crea un servidor de Minecraft Java gratis en tu PC con Windows o Linux, sin comandos. Mods de Fabric, Forge y NeoForge con un clic, launcher de Minecraft incluido y túneles para jugar con amigos.">
+  <meta name="keywords" content="servidor minecraft, servidor de minecraft gratis, crear servidor minecraft, launcher minecraft, minecraft server, servidor minecraft con mods, minecraft java, fabric, forge, neoforge, jugar minecraft con amigos">
+  <link rel="canonical" href="https://santi1303ss.github.io/MineServer/">
+  <meta name="theme-color" content="#eceef0">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="MineServer">
+  <meta property="og:title" content="MineServer: tu servidor de Minecraft gratis, en tu PC">
+  <meta property="og:description" content="Crea y maneja servidores de Minecraft Java sin comandos. Mods con un clic, launcher incluido y túneles para jugar con amigos.">
+  <meta property="og:url" content="https://santi1303ss.github.io/MineServer/">
+  <meta property="og:image" content="https://santi1303ss.github.io/MineServer/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "MineServer",
+    "alternateName": ["MineServer launcher de Minecraft", "Servidor de Minecraft gratis"],
+    "description": "Crea y maneja servidores de Minecraft Java en tu PC, sin comandos. Tienda de mods, launcher de Minecraft y túneles para jugar con amigos.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Windows 10, Windows 11, Linux",
+    "softwareVersion": "0.3.0",
+    "inLanguage": ["es", "en"],
+    "license": "https://opensource.org/licenses/MIT",
+    "url": "https://santi1303ss.github.io/MineServer/",
+    "downloadUrl": "https://github.com/santi1303ss/MineServer/releases/latest",
+    "image": "https://santi1303ss.github.io/MineServer/img/og.jpg",
+    "screenshot": "https://santi1303ss.github.io/MineServer/img/og.jpg",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "¿MineServer es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. MineServer es gratis y de código abierto, sin anuncios ni planes de pago. El servidor corre en tu PC, así que no pagas hosting." } },
+      { "@type": "Question", "name": "¿Cómo juegan mis amigos en mi servidor de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "En la misma red entran con la IP de tu PC. Desde otras casas, MineServer crea un túnel gratis y te da una dirección para compartir, sin abrir puertos del router." } },
+      { "@type": "Question", "name": "¿Puedo poner mods en mi servidor de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Con Fabric, Forge o NeoForge usas la tienda de mods incorporada: buscas, instalas con un clic y MineServer te avisa si un mod necesita otro." } },
+      { "@type": "Question", "name": "¿Qué necesito para usar MineServer?", "acceptedAnswer": { "@type": "Answer", "text": "Un PC con Windows 10, Windows 11 o Linux y Java 21. Para unos pocos amigos alcanzan 4 GB de memoria libres." } },
+      { "@type": "Question", "name": "¿MineServer incluye un launcher de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en beta. Creas instancias de Minecraft con su versión y sus mods, eliges tu skin y capa, y juegas desde la misma app." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">MineServer</a>
+    <nav aria-label="Principal">
+      <a href="#funciones">Funciones</a>
+      <a href="guia.html">Guía</a>
+      <a href="novedades.html">Novedades</a>
+      <a href="#comunidad">Comunidad</a>
+    </nav>
+    <a class="btn" href="#descargar">Descargar</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="layer birch hero">
+  <div class="wrap">
+    <div class="copy">
+      <h1>Tu servidor de Minecraft, gratis y en tu PC</h1>
+      <p class="lede">Crea un servidor de Minecraft Java en un par de clics, ponle mods e invita a tus amigos. Sin comandos, sin pagar hosting y con launcher incluido.</p>
+      <div class="cta">
+        <a class="btn" data-os-link data-file="exe" href="https://github.com/santi1303ss/MineServer/releases/latest">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Descargar para <span data-os-label>Windows</span>
+        </a>
+        <a class="btn ghost" href="#descargar" data-show="tab-linux">¿Usas Linux?</a>
+        <small>Versión <span data-version>0.3.0</span>, gratis y de código abierto</small>
+      </div>
+    </div>
+    <div class="shot">
+      <img src="img/servidores.webp" width="1440" height="900" alt="La pantalla de servidores de MineServer con un servidor encendido">
+    </div>
+  </div>
+</section>
+
+<section class="layer birch" id="funciones" aria-labelledby="f-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="f-title">Todo lo de un servidor, sin pelear con él</h2>
+      <p class="lede">MineServer descarga lo necesario, arma la configuración y te deja manejar cada mundo desde botones claros.</p>
+    </div>
+    <div class="features">
+      <div><h3>Servidores con o sin mods</h3><p>Vanilla, Fabric, Forge y NeoForge en la versión de Minecraft que quieras. Varios mundos por servidor.</p></div>
+      <div><h3>Tienda de mods incorporada</h3><p>Busca, instala con un clic y activa o desactiva con un interruptor. Te avisa si a un mod le falta otro.</p></div>
+      <div><h3>Juega con amigos desde otras casas</h3><p>Túneles gratis con una dirección para compartir. No hay que tocar el router.</p></div>
+      <div><h3>Launcher de Minecraft <span class="tag">Beta</span></h3><p>Crea instancias con su versión y sus mods y entra a jugar desde la misma app.</p></div>
+      <div><h3>Tienda de skins y capas</h3><p>Elige tu skin y tu capa, guarda tus favoritas y míralas antes de ponértelas.</p></div>
+      <div><h3>Consola y jugadores</h3><p>La consola en vivo, lista blanca y operadores sin escribir comandos.</p></div>
+      <div><h3>Logros escondidos</h3><p>32 logros que se ganan curioseando la app. Algunos son secretos.</p></div>
+      <div><h3>A tu gusto</h3><p>Temas Birch, Deepslate, Nether y End, música de fondo y tus propias canciones.</p></div>
+      <div><h3>Se actualiza sola</h3><p>Las nuevas versiones llegan firmadas y se instalan con un clic.</p></div>
+    </div>
+    <div class="gallery">
+      <figure><img src="img/tienda.webp" width="1440" height="900" loading="lazy" alt="La tienda de mods de MineServer"><figcaption>La tienda de mods</figcaption></figure>
+      <figure><img src="img/consola.webp" width="1440" height="900" loading="lazy" alt="La consola en vivo de un mundo"><figcaption>La consola en vivo</figcaption></figure>
+      <figure><img src="img/tuneles.webp" width="1440" height="900" loading="lazy" alt="Los túneles para jugar con amigos"><figcaption>Túneles para tus amigos</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="layer deepslate" aria-labelledby="s-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="s-title">De cero a jugando en cuatro pasos</h2>
+      <p class="lede">La primera vez la app te acompaña con una guía. Así se ve el camino:</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Instala MineServer</h3><p>Descárgalo para Windows o Linux y ten Java 21 instalado.</p></li>
+      <li><h3>Crea un servidor</h3><p>Elige el motor y la versión de Minecraft. Lo demás se descarga solo.</p></li>
+      <li><h3>Crea un mundo y enciéndelo</h3><p>Nombre, modo de juego y dificultad. Un botón lo enciende.</p></li>
+      <li><h3>Entra desde Minecraft</h3><p>Multijugador, Agregar servidor y pega la dirección que te da la app.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="layer deepslate" id="descargar" aria-labelledby="d-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="d-title">Descargar MineServer</h2>
+      <p class="lede">Elige tu sistema. Si es Linux, te mostramos el archivo justo para tu distro.</p>
+    </div>
+
+    <div class="picker" id="systems" role="tablist" aria-label="Sistema">
+      <button type="button" role="tab" id="tab-windows" aria-controls="p-windows" aria-selected="true">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+        Windows
+      </button>
+      <button type="button" role="tab" id="tab-linux" aria-controls="p-linux" aria-selected="false" tabindex="-1">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2c-2.2 0-3.6 1.8-3.6 4.3 0 1.4-.4 2.4-1.3 3.7C5.8 11.8 5 13.6 5 15.6c0 .7.1 1.3.3 1.9-.8.4-1.8.9-1.8 1.8 0 1.3 2.1 1.4 3.3 2.2.8.5 1.6.5 2.3 0 .5-.3 1.6-.5 2.9-.5s2.4.2 2.9.5c.7.5 1.5.5 2.3 0 1.2-.8 3.3-.9 3.3-2.2 0-.9-1-1.4-1.8-1.8.2-.6.3-1.2.3-1.9 0-2-.8-3.8-2.1-5.6-.9-1.3-1.3-2.3-1.3-3.7C15.6 3.8 14.2 2 12 2Zm-1.4 4.2a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6Zm2.8 0a.8.8 0 1 1 0 1.6.8.8 0 0 1 0-1.6ZM12 9c.9 0 1.6.4 1.6.8S12.9 11 12 11s-1.6-.8-1.6-1.2S11.1 9 12 9Zm0 3.2c1.9 0 3.2 1.4 3.2 3.4S13.9 19 12 19s-3.2-1.4-3.2-3.4 1.3-3.4 3.2-3.4Z"/></svg>
+        Linux
+      </button>
+    </div>
+
+    <div class="panel" id="p-windows" role="tabpanel" aria-labelledby="tab-windows">
+      <h3>Windows 10 y 11</h3>
+      <p>El instalador normal, para la mayoría de personas.</p>
+      <div class="file">
+        <a class="btn" data-file="exe" href="https://github.com/santi1303ss/MineServer/releases/latest">Descargar instalador</a>
+        <span class="name" data-file="exe">MineServer_0.3.0_x64-setup.exe</span>
+      </div>
+      <ol>
+        <li>Abre el archivo que bajaste</li>
+        <li>Si sale Windows protegió tu PC, toca Más información y luego Ejecutar de todas formas. Aparece porque el instalador aún no tiene una firma de pago</li>
+        <li>Elige el idioma y listo, MineServer queda en el menú Inicio</li>
+      </ol>
+      <div class="others">
+        <a data-file="msi" href="https://github.com/santi1303ss/MineServer/releases/latest">Instalador msi, para empresas y escuelas</a>
+        <a data-file="zip" href="https://github.com/santi1303ss/MineServer/releases/latest">Versión web sin instalar, se usa desde el navegador</a>
+      </div>
+      <div class="note"><p><strong>Necesitas Java 21.</strong> Instala <a href="https://adoptium.net/temurin/releases/?version=21" rel="noopener">Temurin 21</a> con su instalador msi. MineServer lo encuentra solo.</p></div>
+    </div>
+
+    <div class="panel" id="p-linux" role="tabpanel" aria-labelledby="tab-linux" hidden>
+      <h3>¿Qué distro usas?</h3>
+      <p>Si no sabes, mira el nombre que sale al iniciar tu PC o en Configuración, Acerca de.</p>
+      <div class="picker small distros" role="tablist" aria-label="Distro" style="margin-top:1rem">
+        <button type="button" role="tab" id="d-ubuntu" aria-controls="p-ubuntu" aria-selected="true">Ubuntu, Mint, Debian, Pop!_OS, Zorin</button>
+        <button type="button" role="tab" id="d-fedora" aria-controls="p-fedora" aria-selected="false" tabindex="-1">Fedora, Nobara</button>
+        <button type="button" role="tab" id="d-suse" aria-controls="p-suse" aria-selected="false" tabindex="-1">openSUSE</button>
+        <button type="button" role="tab" id="d-other" aria-controls="p-other" aria-selected="false" tabindex="-1">Arch, Manjaro u otra</button>
+        <button type="button" role="tab" id="d-server" aria-controls="p-server" aria-selected="false" tabindex="-1">Servidor sin escritorio</button>
+      </div>
+
+      <div id="p-ubuntu" role="tabpanel" aria-labelledby="d-ubuntu">
+        <div class="file"><a class="btn" data-file="deb" href="https://github.com/santi1303ss/MineServer/releases/latest">Descargar .deb</a><span class="name" data-file="deb">MineServer_0.3.0_amd64.deb</span></div>
+        <p style="margin-top:1rem">Abre una terminal en la carpeta de descargas e instala Java y MineServer:</p>
+        <div class="term" data-cmd="sudo apt install openjdk-21-jre ./{deb}">sudo apt install openjdk-21-jre ./MineServer_0.3.0_amd64.deb</div>
+        <p style="margin-top:1rem">También puedes abrir el archivo con doble clic desde el gestor de software. Te avisa cuando haya una versión nueva.</p>
+      </div>
+      <div id="p-fedora" role="tabpanel" aria-labelledby="d-fedora" hidden>
+        <div class="file"><a class="btn" data-file="rpm" href="https://github.com/santi1303ss/MineServer/releases/latest">Descargar .rpm</a><span class="name" data-file="rpm">MineServer-0.3.0-1.x86_64.rpm</span></div>
+        <div class="term" data-cmd="sudo dnf install java-21-openjdk ./{rpm}">sudo dnf install java-21-openjdk ./MineServer-0.3.0-1.x86_64.rpm</div>
+      </div>
+      <div id="p-suse" role="tabpanel" aria-labelledby="d-suse" hidden>
+        <div class="file"><a class="btn" data-file="rpm" href="https://github.com/santi1303ss/MineServer/releases/latest">Descargar .rpm</a><span class="name" data-file="rpm">MineServer-0.3.0-1.x86_64.rpm</span></div>
+        <div class="term" data-cmd="sudo zypper install java-21-openjdk ./{rpm}">sudo zypper install java-21-openjdk ./MineServer-0.3.0-1.x86_64.rpm</div>
+      </div>
+      <div id="p-other" role="tabpanel" aria-labelledby="d-other" hidden>
+        <p style="margin-top:1rem">El AppImage funciona en casi cualquier distro y se actualiza solo.</p>
+        <div class="file"><a class="btn" data-file="appimage" href="https://github.com/santi1303ss/MineServer/releases/latest">Descargar AppImage</a><span class="name" data-file="appimage">MineServer_0.3.0_amd64.AppImage</span></div>
+        <p style="margin-top:1rem">En Arch y Manjaro instala Java así, en otras usa su paquete de Java 21:</p>
+        <div class="term" data-cmd="sudo pacman -S jre21-openjdk">sudo pacman -S jre21-openjdk</div>
+        <p style="margin-top:1rem">Luego dale permiso y ábrelo:</p>
+        <div class="term" data-cmd="chmod +x {appimage} &amp;&amp; ./{appimage}">chmod +x MineServer_0.3.0_amd64.AppImage &amp;&amp; ./MineServer_0.3.0_amd64.AppImage</div>
+      </div>
+      <div id="p-server" role="tabpanel" aria-labelledby="d-server" hidden>
+        <p style="margin-top:1rem">Para un PC sin pantalla, como uno con Ubuntu Server. Es la misma app, se maneja desde el navegador de otro PC.</p>
+        <div class="file"><a class="btn" data-file="tar" href="https://github.com/santi1303ss/MineServer/releases/latest">Descargar versión web</a><span class="name" data-file="tar">mineserver-web-linux-x64.tar.gz</span></div>
+        <div class="term" data-cmd="tar xzf {tar} &amp;&amp; cd mineserver-web-linux-x64 &amp;&amp; ./mineserver --no-browser">tar xzf mineserver-web-linux-x64.tar.gz &amp;&amp; cd mineserver-web-linux-x64 &amp;&amp; ./mineserver --no-browser</div>
+        <p style="margin-top:1rem">Copia el enlace que muestra y ábrelo desde tu PC con un túnel SSH:</p>
+        <div class="term" data-cmd="ssh -L 3060:127.0.0.1:3060 usuario@tu-servidor">ssh -L 3060:127.0.0.1:3060 usuario@tu-servidor</div>
+      </div>
+    </div>
+
+    <p class="more"><a href="https://github.com/santi1303ss/MineServer/releases">Todas las versiones y archivos</a></p>
+  </div>
+</section>
+
+<section class="layer nether" id="novedades" aria-labelledby="n-title">
+  <div class="wrap cols">
+    <div>
+      <div class="head">
+        <h2 id="n-title">Lo nuevo</h2>
+        <p class="lede">Cada versión llega sola a tu app.</p>
+      </div>
+      <article class="release">
+        <header><h3>Versión 0.3.0</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
+        <ul>
+          <li>Tienda de mods en servidores igual a la del launcher, con lo que necesita cada mod</li>
+          <li>32 logros en un árbol de habilidades</li>
+          <li>Tu propia música de fondo y modo DJ</li>
+          <li>Ajustes de Simple Voice Chat en cada mundo</li>
+          <li>La dirección del túnel junto a la de tu PC, lista para copiar</li>
+        </ul>
+      </article>
+      <a class="more" href="novedades.html">Ver todas las novedades</a>
+    </div>
+    <div>
+      <div class="head">
+        <h2>Lo que viene</h2>
+        <p class="lede">Lo que estamos preparando. Las ideas pueden cambiar con lo que propongas.</p>
+      </div>
+      <ul class="roadmap">
+        <li><h3>Tienda más rápida <span class="state">En camino</span></h3><p>Los mods que ya viste abren al instante y las búsquedas repetidas no esperan.</p></li>
+        <li><h3>Launcher estable <span class="state">En camino</span></h3><p>El launcher deja de ser beta y queda activo para todos.</p></li>
+        <li><h3>Copias de seguridad <span class="state idea">Idea</span></h3><p>Guardar tus mundos con un clic y volver atrás si algo sale mal.</p></li>
+        <li><h3>MineServer para Mac <span class="state idea">Idea</span></h3><p>La misma app en macOS.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="layer end" id="comunidad" aria-labelledby="c-title">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="c-title">Comunidad</h2>
+      <p class="lede">Pregunta, cuenta qué te gustaría ver o muestra tu servidor. Necesitas una cuenta gratis de GitHub para escribir.</p>
+    </div>
+    <div class="community">
+      <form class="box" id="suggest">
+        <h3>Buzón de sugerencias</h3>
+        <p>Escribe tu idea y se abre lista para publicar en el foro.</p>
+        <label for="s-kind">Tipo</label>
+        <select id="s-kind" name="kind">
+          <option value="ideas">Sugerencia o idea</option>
+          <option value="q-a">Pregunta</option>
+          <option value="general">Otra cosa</option>
+        </select>
+        <label for="s-title">Título</label>
+        <input id="s-title" name="title" required maxlength="120" placeholder="Por ejemplo, copias de seguridad automáticas">
+        <label for="s-body">Cuéntanos más</label>
+        <textarea id="s-body" name="body" required placeholder="Qué te gustaría y para qué te serviría"></textarea>
+        <button class="btn" type="submit">Enviar al foro</button>
+      </form>
+      <div class="links">
+        <a href="https://github.com/santi1303ss/MineServer/discussions"><strong>Foro</strong><span>Preguntas, ideas y servidores de otros jugadores</span></a>
+        <a href="https://github.com/santi1303ss/MineServer/issues/new"><strong>Reportar un error</strong><span>Algo no funciona como debería</span></a>
+        <a href="guia.html"><strong>Guía</strong><span>Cada pantalla explicada con capturas</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="layer end" id="preguntas" aria-labelledby="q-title">
+  <div class="wrap">
+    <div class="head"><h2 id="q-title">Preguntas frecuentes</h2></div>
+    <div class="faq">
+      <details><summary>¿MineServer es gratis?</summary><div><p>Sí. Es gratis y de código abierto, sin anuncios ni planes de pago. El servidor corre en tu PC, así que no pagas hosting.</p></div></details>
+      <details><summary>¿Cómo juegan mis amigos en mi servidor?</summary><div><p>En la misma red entran con la IP de tu PC. Desde otras casas, MineServer crea un túnel gratis y te da una dirección para compartir, sin abrir puertos del router.</p></div></details>
+      <details><summary>¿Puedo poner mods?</summary><div><p>Sí. Con Fabric, Forge o NeoForge usas la tienda de mods incorporada: buscas, instalas con un clic y te avisa si un mod necesita otro.</p></div></details>
+      <details><summary>¿Qué necesito?</summary><div><p>Un PC con Windows 10, Windows 11 o Linux y Java 21. Para unos pocos amigos alcanzan 4 GB de memoria libres, con muchos mods mejor 6 u 8 GB.</p></div></details>
+      <details><summary>¿Incluye un launcher de Minecraft?</summary><div><p>Sí, en beta. Actívalo en Ajustes, crea instancias con su versión y sus mods, elige tu skin y capa y juega desde la misma app.</p></div></details>
+      <details><summary>¿Es seguro?</summary><div><p>MineServer solo acepta conexiones desde tu propio PC, pide una sesión y comprueba cada descarga. Las actualizaciones van firmadas, así que nadie puede colar una versión falsa.</p></div></details>
+      <details><summary>¿Funciona en Mac?</summary><div><p>Todavía no, está entre las ideas de lo que viene.</p></div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="layer end foot">
+  <div class="wrap">
+    <p>MineServer es un proyecto independiente, no está afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios. Para usar un servidor de Minecraft aceptas el <a href="https://aka.ms/MinecraftEULA" rel="noopener">EULA de Minecraft</a>.</p>
+    <nav aria-label="Pie">
+      <a href="guia.html">Guía</a>
+      <a href="novedades.html">Novedades</a>
+      <a href="https://github.com/santi1303ss/MineServer/discussions">Foro</a>
+      <a href="https://github.com/santi1303ss/MineServer">Código</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

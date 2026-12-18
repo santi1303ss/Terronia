@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía de MineServer: cómo crear y manejar tu servidor de Minecraft</title>
+  <meta name="description" content="Guía paso a paso de MineServer: crear un servidor de Minecraft, mundos, consola, jugadores, tienda de mods y túneles para jugar con amigos.">
+  <meta name="keywords" content="servidor minecraft, servidor de minecraft gratis, crear servidor minecraft, launcher minecraft, minecraft server, servidor minecraft con mods, minecraft java, fabric, forge, neoforge, jugar minecraft con amigos">
+  <link rel="canonical" href="https://santi1303ss.github.io/MineServer/guia.html">
+  <meta name="theme-color" content="#eceef0">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="MineServer">
+  <meta property="og:title" content="MineServer: tu servidor de Minecraft gratis, en tu PC">
+  <meta property="og:description" content="Crea y maneja servidores de Minecraft Java sin comandos. Mods con un clic, launcher incluido y túneles para jugar con amigos.">
+  <meta property="og:url" content="https://santi1303ss.github.io/MineServer/guia.html">
+  <meta property="og:image" content="https://santi1303ss.github.io/MineServer/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  </head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">MineServer</a>
+    <nav aria-label="Principal">
+      <a href="./#funciones">Funciones</a>
+      <a href="guia.html" aria-current="page">Guía</a>
+      <a href="novedades.html">Novedades</a>
+      <a href="./#comunidad">Comunidad</a>
+    </nav>
+    <a class="btn" href="./#descargar">Descargar</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="layer birch" style="padding-bottom:3rem">
+  <div class="wrap">
+    <h1>Guía de MineServer</h1>
+    <p class="lede">Cada pantalla, qué hace y cómo usarla. La app también trae una guía animada que se abre con el botón Guía.</p>
+  </div>
+</section>
+<section class="layer deepslate">
+  <div class="wrap doc">
+    <nav class="toc" aria-label="Secciones">
+      <a href="#servidores">Servidores</a>
+      <a href="#mundos">Mundos</a>
+      <a href="#consola">Consola</a>
+      <a href="#ajustes-del-mundo">Ajustes del mundo</a>
+      <a href="#jugadores">Jugadores</a>
+      <a href="#tienda-de-mods">Tienda de mods</a>
+      <a href="#mods">Mods</a>
+      <a href="#túneles">Túneles</a>
+      <a href="#ajustes">Ajustes</a>
+    </nav>
+    <article class="prose">
+      <h2 id="servidores">Servidores</h2>
+      <img src="img/servidores.webp" width="1440" height="900" loading="lazy" alt="Servidores">
+      <p>Un servidor es una versión de Minecraft con su motor. Cada tarjeta muestra si está encendido, el mundo elegido y la memoria.</p>
+      <p>Para crear uno toca <strong>Nuevo servidor</strong>:</p>
+      <img src="img/nuevo-servidor.webp" width="1440" height="900" loading="lazy" alt="Nuevo servidor">
+      <ul><li><strong>Nombre</strong>: el que quieras</li><li><strong>Motor</strong>: Vanilla es Minecraft sin cambios, Fabric, Forge y NeoForge admiten mods</li><li><strong>Versión de Minecraft</strong>: la misma que usan tú y tus amigos</li><li><strong>Memoria</strong>: 4GB alcanza para unos pocos amigos, con muchos mods sube a 6GB u 8GB</li><li><strong>Avanzado</strong>: elegir otro Java o agregar opciones de Java, casi nunca hace falta</li></ul>
+      <h2 id="mundos">Mundos</h2>
+      <img src="img/mundos.webp" width="1440" height="900" loading="lazy" alt="Mundos">
+      <p>Cada servidor puede tener varios mundos, pero solo uno funciona a la vez. Toca <strong>Nuevo mundo</strong>, ponle nombre, modo de juego, dificultad y puerto. Si tienes túneles de playit, el puerto se elige de una lista con sus nombres.</p>
+      <ul><li><strong>Activo</strong>: el mundo está encendido y se puede entrar</li><li><strong>Elegido</strong>: es el que arranca cuando enciendes el servidor</li><li><strong>Elegir</strong>: cambia el mundo que arranca</li></ul>
+      <p>La primera vez MineServer descarga el servidor de Minecraft, tarda un par de minutos.</p>
+      <h2 id="consola">Consola</h2>
+      <img src="img/consola.webp" width="1440" height="900" loading="lazy" alt="Consola">
+      <p>Lo que dice el servidor en vivo. Abajo puedes escribir comandos, sin la <code>/</code>:</p>
+      <ul><li><code>say hola a todos</code></li><li><code>time set day</code></li><li><code>gamemode creative TuNombre</code>, la consola no es un jugador, así que siempre pon el nombre</li><li><code>stop</code> apaga el servidor guardando el mundo</li></ul>
+      <p><strong>Encender servidor</strong> arranca el mundo elegido. Copia la dirección que sale debajo del nombre para entrar desde Minecraft.</p>
+      <h2 id="ajustes-del-mundo">Ajustes del mundo</h2>
+      <img src="img/ajustes-mundo.webp" width="1440" height="900" loading="lazy" alt="Ajustes del mundo">
+      <p>Cuatro secciones que se abren y cierran tocándolas, y recuerdan cómo las dejaste:</p>
+      <ul><li><strong>Lista de servidores</strong>: la imagen y el mensaje que ven los jugadores en Multijugador. Escribe el mensaje directo en la tarjeta. Cualquier imagen sirve, se recorta sola</li><li><strong>Jugabilidad</strong>: modo, dificultad, extremo, daño entre jugadores, monstruos, Nether, volar, bloques de comandos</li><li><strong>Jugadores y acceso</strong>: máximo de jugadores, lista blanca, modo online</li><li><strong>Red y rendimiento</strong>: puerto, distancia de visión, chat de voz</li></ul>
+      <p>Toca <strong>Guardar</strong> cuando termines. Si el mundo está encendido, algunos cambios se ven al reiniciarlo.</p>
+      <h2 id="jugadores">Jugadores</h2>
+      <img src="img/jugadores.webp" width="1440" height="900" loading="lazy" alt="Jugadores">
+      <ul><li><strong>Lista blanca</strong>: con el interruptor encendido solo entran los que estén en la lista</li><li><strong>Operadores</strong>: pueden usar comandos dentro del juego</li></ul>
+      <p>Escribe el nombre exacto de Minecraft y toca Agregar. Si el mundo está encendido se aplica al instante.</p>
+      <h2 id="tienda-de-mods">Tienda de mods</h2>
+      <img src="img/tienda.webp" width="1440" height="900" loading="lazy" alt="Tienda de mods">
+      <p>Solo aparece en servidores Fabric, Forge y NeoForge. Muestra mods que funcionan en un servidor con tu motor y versión. Busca, ordena y toca <strong>Instalar</strong>. Cada descarga se verifica antes de guardarla.</p>
+      <p>Los mods que solo cambian lo que ves, como shaders o minimapas, también van en el Minecraft de cada jugador.</p>
+      <h2 id="mods">Mods</h2>
+      <img src="img/mods.webp" width="1440" height="900" loading="lazy" alt="Mods">
+      <p>Los mods instalados en el mundo:</p>
+      <ul><li>El interruptor los activa o desactiva sin borrarlos</li><li>La papelera los borra</li><li>Arriba eliges ver 1, 2 o 4 columnas</li><li>La carpeta con el ojo abre la carpeta de mods para poner archivos a mano</li><li><strong>Agregar un mod desde un enlace de descarga</strong> sirve para mods que no están en la tienda</li></ul>
+      <p>Los cambios se aplican al reiniciar el servidor.</p>
+      <h2 id="túneles">Túneles</h2>
+      <img src="img/tuneles.webp" width="1440" height="900" loading="lazy" alt="Túneles">
+      <p>Para que tus amigos entren desde fuera de tu casa sin tocar el router, MineServer usa <a href="https://playit.gg">playit.gg</a>, que es gratis.</p>
+      <p>1. En <strong>Ajustes de servidores</strong>, toca <strong>Descargar playit</strong>, o <strong>Buscar playit</strong> si ya lo tienes 2. En Túneles toca <strong>Encender playit</strong> y vincula tu cuenta la primera vez 3. En playit.gg crea un túnel <strong>Minecraft Java</strong> que apunte al puerto de tu mundo 4. Toca <strong>Actualizar túneles</strong> y <strong>Usar para Minecraft</strong> 5. Pasa esa dirección a tus amigos, la escriben en Multijugador</p>
+      <p>Si usas un mod de chat de voz como Simple Voice Chat, crea también un túnel <strong>UDP</strong> con su puerto y toca <strong>Usar para chat de voz</strong>. <strong>Comprobar</strong> dice si cada dirección funciona.</p>
+      <h2 id="ajustes">Ajustes</h2>
+      <img src="img/ajustes.webp" width="1440" height="900" loading="lazy" alt="Ajustes">
+      <ul><li><strong>Tema</strong>: Sistema, Deepslate, Birch, Nether o End</li><li><strong>Preferencias</strong>: idioma, tamaño de letra, animaciones, más contraste, sonidos y música</li><li><strong>Ajustes de servidores</strong>: dónde se guardan los mundos, playit, Java y la memoria para servidores nuevos</li></ul>
+    </article>
+  </div>
+</section>
+</main>
+
+<footer class="layer end foot">
+  <div class="wrap">
+    <p>MineServer es un proyecto independiente, no está afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios. Para usar un servidor de Minecraft aceptas el <a href="https://aka.ms/MinecraftEULA" rel="noopener">EULA de Minecraft</a>.</p>
+    <nav aria-label="Pie">
+      <a href="guia.html">Guía</a>
+      <a href="novedades.html">Novedades</a>
+      <a href="https://github.com/santi1303ss/MineServer/discussions">Foro</a>
+      <a href="https://github.com/santi1303ss/MineServer">Código</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

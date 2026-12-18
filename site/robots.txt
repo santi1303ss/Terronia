@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://santi1303ss.github.io/MineServer/sitemap.xml
+Sitemap: https://santi1303ss.github.io/Terronia/sitemap.xml

@@ -1,25 +1,54 @@
-MIT License
+Terronia
+Copyright (c) 2026 Santiago Lopez. All rights reserved.
 
-Copyright (c) 2026 Santiago Lopez
+This software, including its source code, compiled programs, installers,
+interface, artwork and documentation (the "Software"), is proprietary and
+protected by copyright law and international treaties.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+You may download, install and use the Software for free, for your own
+personal use, in the form it is published by the author.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Without the author's prior written permission, you may not, in whole or in
+part:
+
+  - copy, modify, translate or create works based on the Software;
+  - decompile, disassemble, reverse engineer or otherwise try to obtain its
+    source code, except where the law expressly allows it despite this
+    restriction;
+  - extract, reuse or republish its code, interface, artwork or text;
+  - sell, rent, sublicense, redistribute or publish the Software, or modified
+    copies of it.
+
+These terms apply to people and to automated tools alike, including artificial
+intelligence systems, code assistants and scrapers. Anyone, or anything,
+analysing, decompiling or copying the Software on someone else's behalf must
+respect them too.
+
+The Software includes open source components that remain under their own
+licenses; those licenses apply only to those components.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
 
-MineServer is not affiliated with Mojang Studios or Microsoft. Minecraft is a
+Versions published before 1.4.0 under the MIT License keep that license; this
+license applies to version 1.4.0 and later.
+
+Terronia is not affiliated with Mojang Studios or Microsoft. Minecraft is a
 trademark of Mojang Studios. Running a Minecraft server requires accepting the
 Minecraft EULA (https://aka.ms/MinecraftEULA).
+
+-------------------------------------------------------------------------------
+
+Terronia
+Copyright (c) 2026 Santiago Lopez. Todos los derechos reservados.
+
+Este software, con su código fuente, programas, instaladores, interfaz, arte y
+documentación, es propietario y está protegido por las leyes de derechos de
+autor. Puedes descargarlo, instalarlo y usarlo gratis para tu uso personal.
+
+Sin permiso escrito del autor no puedes copiarlo, modificarlo, descompilarlo,
+hacerle ingeniería inversa, extraer o reutilizar su código, interfaz, arte o
+textos, ni venderlo, redistribuirlo o publicarlo, en todo o en parte. Estas
+condiciones valen igual para personas y para herramientas automáticas, incluida
+la inteligencia artificial.

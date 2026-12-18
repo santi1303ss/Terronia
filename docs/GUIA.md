@@ -1,4 +1,4 @@
-# Guía de MineServer
+# Guía de Terronia
 
 Cada pantalla, qué hace y cómo usarla.
 
@@ -38,7 +38,7 @@ Cada servidor puede tener varios mundos, pero solo uno funciona a la vez. Toca *
 - **Elegido**: es el que arranca cuando enciendes el servidor
 - **Elegir**: cambia el mundo que arranca
 
-La primera vez MineServer descarga el servidor de Minecraft, tarda un par de minutos.
+La primera vez Terronia descarga el servidor de Minecraft, tarda un par de minutos.
 
 ## Consola
 
@@ -101,7 +101,7 @@ Los cambios se aplican al reiniciar el servidor.
 
 ![Túneles](img/tuneles.png)
 
-Para que tus amigos entren desde fuera de tu casa sin tocar el router, MineServer usa [playit.gg](https://playit.gg), que es gratis.
+Para que tus amigos entren desde fuera de tu casa sin tocar el router, Terronia usa [playit.gg](https://playit.gg), que es gratis.
 
 1. En **Ajustes de servidores**, toca **Descargar playit**, o **Buscar playit** si ya lo tienes
 2. En Túneles toca **Encender playit** y vincula tu cuenta la primera vez

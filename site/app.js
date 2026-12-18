@@ -1,16 +1,16 @@
 // Downloads that follow the latest release, the system picker, copy buttons
-// and the suggestion box. The page works without it, with version 0.3.0.
-const REPO = "santi1303ss/MineServer";
-let version = "0.3.0";
+// and the suggestion box. The page works without it, with version 1.4.0.
+const REPO = "santi1303ss/Terronia";
+let version = "1.4.0";
 
 const files = (v) => ({
-  exe: `MineServer_${v}_x64-setup.exe`,
-  msi: `MineServer_${v}_x64_es-ES.msi`,
-  zip: "mineserver-web-windows-x64.zip",
-  deb: `MineServer_${v}_amd64.deb`,
-  rpm: `MineServer-${v}-1.x86_64.rpm`,
-  appimage: `MineServer_${v}_amd64.AppImage`,
-  tar: "mineserver-web-linux-x64.tar.gz",
+  exe: `Terronia_${v}_x64-setup.exe`,
+  msi: `Terronia_${v}_x64_es-ES.msi`,
+  zip: "terronia-web-windows-x64.zip",
+  deb: `Terronia_${v}_amd64.deb`,
+  rpm: `Terronia-${v}-1.x86_64.rpm`,
+  appimage: `Terronia_${v}_amd64.AppImage`,
+  tar: "terronia-web-linux-x64.tar.gz",
 });
 
 function render() {

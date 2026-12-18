@@ -2,17 +2,17 @@
   <img src="docs/img/icon.png" width="112" alt="">
 </p>
 
-<h1 align="center">MineServer</h1>
+<h1 align="center">Terronia</h1>
 
 <p align="center">Crea y maneja servidores de Minecraft Java en tu PC, sin comandos ni configuraciones raras</p>
 
 <p align="center">
-  <a href="https://github.com/santi1303ss/MineServer/releases/latest"><b>Descargar</b></a> ·
+  <a href="https://github.com/santi1303ss/Terronia/releases/latest"><b>Descargar</b></a> ·
   <a href="docs/GUIA.md">Guía paso a paso</a> ·
   <a href="#preguntas-frecuentes">Preguntas</a>
 </p>
 
-![MineServer](docs/img/servidores.png)
+![Terronia](docs/img/servidores.png)
 
 ## Qué hace
 
@@ -27,17 +27,17 @@
 
 ## Descargar
 
-Ve a la [última versión](https://github.com/santi1303ss/MineServer/releases/latest) y baja el archivo para tu sistema:
+Ve a la [última versión](https://github.com/santi1303ss/Terronia/releases/latest) y baja el archivo para tu sistema:
 
 | Sistema | Archivo |
 |---|---|
-| Windows 10 y 11 | `MineServer_x.y.z_x64-setup.exe` |
-| Windows, para empresas | `MineServer_x.y.z_x64_es-ES.msi` |
-| Ubuntu, Debian, Mint, Pop!_OS | `MineServer_x.y.z_amd64.deb` |
-| Fedora, openSUSE | `MineServer-x.y.z-1.x86_64.rpm` |
-| Cualquier otra distro | `MineServer_x.y.z_amd64.AppImage` |
-| Versión web, Windows | `mineserver-web-windows-x64.zip` |
-| Versión web, Linux o servidor sin escritorio | `mineserver-web-linux-x64.tar.gz` |
+| Windows 10 y 11 | `Terronia_x.y.z_x64-setup.exe` |
+| Windows, para empresas | `Terronia_x.y.z_x64_es-ES.msi` |
+| Ubuntu, Debian, Mint, Pop!_OS | `Terronia_x.y.z_amd64.deb` |
+| Fedora, openSUSE | `Terronia-x.y.z-1.x86_64.rpm` |
+| Cualquier otra distro | `Terronia_x.y.z_amd64.AppImage` |
+| Versión web, Windows | `terronia-web-windows-x64.zip` |
+| Versión web, Linux o servidor sin escritorio | `terronia-web-linux-x64.tar.gz` |
 
 ## Instalar
 
@@ -49,31 +49,31 @@ Minecraft necesita Java. Instala **Java 21**:
 - Ubuntu y Debian: `sudo apt install openjdk-21-jre-headless`
 - Fedora: `sudo dnf install java-21-openjdk-headless`
 
-MineServer encuentra Java solo.
+Terronia encuentra Java solo.
 
 ### Windows
 
-1. Abre `MineServer_x.y.z_x64-setup.exe`
+1. Abre `Terronia_x.y.z_x64-setup.exe`
 2. Si Windows muestra **Windows protegió tu PC**, toca **Más información** y luego **Ejecutar de todas formas**. Sale porque el instalador aún no tiene firma de pago, no porque tenga algo malo
 3. Elige idioma, acepta la licencia y listo, queda en el menú Inicio
 
 ### Ubuntu y Debian
 
 ```bash
-sudo apt install ./MineServer_x.y.z_amd64.deb
+sudo apt install ./Terronia_x.y.z_amd64.deb
 ```
 
 ### Fedora y openSUSE
 
 ```bash
-sudo dnf install ./MineServer-x.y.z-1.x86_64.rpm
+sudo dnf install ./Terronia-x.y.z-1.x86_64.rpm
 ```
 
 ### Cualquier distro con AppImage
 
 ```bash
-chmod +x MineServer_x.y.z_amd64.AppImage
-./MineServer_x.y.z_amd64.AppImage
+chmod +x Terronia_x.y.z_amd64.AppImage
+./Terronia_x.y.z_amd64.AppImage
 ```
 
 ### Versión web
@@ -81,18 +81,18 @@ chmod +x MineServer_x.y.z_amd64.AppImage
 Es el mismo programa sin ventana, para usarlo desde el navegador. Sirve en PCs sin escritorio, como un servidor con Ubuntu Server.
 
 ```bash
-tar xzf mineserver-web-linux-x64.tar.gz
-cd mineserver-web-linux-x64
-./mineserver
+tar xzf terronia-web-linux-x64.tar.gz
+cd terronia-web-linux-x64
+./terronia
 ```
 
-Se abre el navegador solo. En un servidor sin escritorio usa `./mineserver --no-browser`, copia el enlace que muestra y ábrelo desde tu PC con un túnel SSH:
+Se abre el navegador solo. En un servidor sin escritorio usa `./terronia --no-browser`, copia el enlace que muestra y ábrelo desde tu PC con un túnel SSH:
 
 ```bash
 ssh -L 3060:127.0.0.1:3060 usuario@tu-servidor
 ```
 
-En Windows descomprime el `.zip` y abre `mineserver.exe`.
+En Windows descomprime el `.zip` y abre `terronia.exe`.
 
 ## Primeros pasos
 
@@ -115,21 +115,23 @@ La consola no es un jugador, agrega el nombre: `gamemode creative TuNombre`. O h
 En `Documentos/Minecraft`. Lo puedes cambiar en Ajustes, Ajustes de servidores.
 
 **¿Es seguro?**
-MineServer solo acepta conexiones desde tu propio PC, exige una sesión, verifica cada descarga y no carga nada de otros sitios salvo imágenes de Modrinth.
+Terronia solo acepta conexiones desde tu propio PC, exige una sesión, verifica cada descarga y no carga nada de otros sitios salvo imágenes de Modrinth.
 
 **¿Funciona en Mac?**
 Todavía no.
 
 ## Desinstalar
 
-- Windows: Configuración, Aplicaciones, MineServer, Desinstalar
-- Ubuntu y Debian: `sudo apt remove mineserver`
-- Fedora: `sudo dnf remove mineserver`
+- Windows: Configuración, Aplicaciones, Terronia, Desinstalar
+- Ubuntu y Debian: `sudo apt remove terronia`
+- Fedora: `sudo dnf remove terronia`
+
+Antes la app se llamaba MineServer. En Windows y AppImage la versión vieja se reemplaza sola, en Ubuntu, Debian y Fedora quítala con `sudo apt remove mineserver` o `sudo dnf remove mineserver`
 
 Tus mundos se quedan en `Documentos/Minecraft`, bórralos a mano si ya no los quieres.
 
 ## Licencia
 
-MIT, mira [LICENSE](LICENSE).
+Software propietario, gratis para uso personal, todos los derechos reservados, mira [LICENSE](LICENSE).
 
-MineServer no está afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios. Para usar un servidor de Minecraft aceptas el [EULA de Minecraft](https://aka.ms/MinecraftEULA).
+Terronia no está afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios. Para usar un servidor de Minecraft aceptas el [EULA de Minecraft](https://aka.ms/MinecraftEULA).

@@ -7,7 +7,6 @@ Cada pantalla, qué hace y cómo usarla.
 - [Consola](#consola)
 - [Ajustes del mundo](#ajustes-del-mundo)
 - [Jugadores](#jugadores)
-- [Tienda de mods](#tienda-de-mods)
 - [Mods](#mods)
 - [Túneles](#túneles)
 - [Ajustes](#ajustes)
@@ -75,27 +74,23 @@ Toca **Guardar** cuando termines. Si el mundo está encendido, algunos cambios s
 
 Escribe el nombre exacto de Minecraft y toca Agregar. Si el mundo está encendido se aplica al instante.
 
-## Tienda de mods
-
-![Tienda de mods](img/tienda.png)
-
-Solo aparece en servidores Fabric, Forge y NeoForge. Muestra mods de [Modrinth](https://modrinth.com) que funcionan en un servidor con tu motor y versión. Busca, ordena y toca **Instalar**. Cada descarga se verifica antes de guardarla.
-
-Los mods que solo cambian lo que ves, como shaders o minimapas, también van en el Minecraft de cada jugador.
-
 ## Mods
 
-![Mods](img/mods.png)
+![Mods](img/tienda.png)
 
-Los mods instalados en el mundo:
+Solo aparece en servidores Fabric, Forge y NeoForge. A la izquierda está la tienda con los mods que funcionan con tu motor y versión: busca, ordena y toca **Instalar**. Si un mod necesita otro, Terronia te avisa y lo instalas con un clic.
+
+A la derecha están los mods instalados en el mundo:
 
 - El interruptor los activa o desactiva sin borrarlos
-- La papelera los borra
-- Arriba eliges ver 1, 2 o 4 columnas
-- La carpeta con el ojo abre la carpeta de mods para poner archivos a mano
-- **Agregar un mod desde un enlace de descarga** sirve para mods que no están en Modrinth
+- La X los quita
+- Los botones de arriba cambian entre lista y cuadrícula, y el de las esquinas agranda la sección
+- La carpeta abre la carpeta de mods para poner archivos a mano
+- El enlace agrega un mod desde un enlace de descarga
 
-Los cambios se aplican al reiniciar el servidor.
+Al tocar un mod ves su descripción, sus imágenes y los mods que necesita. Los cambios se aplican la próxima vez que inicies el servidor.
+
+Los mods que solo cambian lo que ves, como shaders o minimapas, también van en el Minecraft de cada jugador.
 
 ## Túneles
 

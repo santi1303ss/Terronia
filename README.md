@@ -41,15 +41,9 @@ Ve a la [última versión](https://github.com/santi1303ss/Terronia/releases/late
 
 ## Instalar
 
-### Antes que nada, Java
+### Java
 
-Minecraft necesita Java. Instala **Java 21**:
-
-- Windows: [Adoptium Temurin 21](https://adoptium.net/temurin/releases/?version=21), el instalador `.msi`
-- Ubuntu y Debian: `sudo apt install openjdk-21-jre-headless`
-- Fedora: `sudo dnf install java-21-openjdk-headless`
-
-Terronia encuentra Java solo.
+No hace falta instalarlo. Si no lo tienes, Terronia descarga el que pide cada versión de Minecraft, el mismo que usa el launcher oficial.
 
 ### Windows
 

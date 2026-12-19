@@ -34,7 +34,7 @@
     "description": "Crea y maneja servidores de Minecraft Java en tu PC, sin comandos. Tienda de mods, launcher de Minecraft y túneles para jugar con amigos.",
     "applicationCategory": "GameApplication",
     "operatingSystem": "Windows 10, Windows 11, Linux",
-    "softwareVersion": "1.4.0",
+    "softwareVersion": "1.4.2",
     "inLanguage": ["es", "en"],
     "url": "https://santi1303ss.github.io/Terronia/",
     "downloadUrl": "https://github.com/santi1303ss/Terronia/releases/latest",
@@ -52,7 +52,7 @@
       { "@type": "Question", "name": "¿Cómo juegan mis amigos en mi servidor de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "En la misma red entran con la IP de tu PC. Desde otras casas, Terronia crea un túnel gratis y te da una dirección para compartir, sin abrir puertos del router." } },
       { "@type": "Question", "name": "¿Puedo poner mods en mi servidor de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Con Fabric, Forge o NeoForge usas la tienda de mods incorporada: buscas, instalas con un clic y Terronia te avisa si un mod necesita otro." } },
       { "@type": "Question", "name": "¿Qué necesito para usar Terronia?", "acceptedAnswer": { "@type": "Answer", "text": "Un PC con Windows 10, Windows 11 o Linux y Java 21. Para unos pocos amigos alcanzan 4 GB de memoria libres." } },
-      { "@type": "Question", "name": "¿Terronia incluye un launcher de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, en beta. Creas instancias de Minecraft con su versión y sus mods, eliges tu skin y capa, y juegas desde la misma app." } }
+      { "@type": "Question", "name": "¿Terronia incluye un launcher de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, viene activado, todavía en beta. Creas instancias de Minecraft con su versión y sus mods, eliges tu skin y capa, y juegas desde la misma app." } }
     ]
   }
   </script>
@@ -86,7 +86,7 @@
           Descargar para <span data-os-label>Windows</span>
         </a>
         <a class="btn ghost" href="#descargar" data-show="tab-linux">¿Usas Linux?</a>
-        <small>Versión <span data-version>1.4.0</span>, gratis para siempre</small>
+        <small>Versión <span data-version>1.4.2</span>, gratis para siempre</small>
       </div>
     </div>
     <div class="shot">
@@ -159,7 +159,7 @@
       <p>El instalador normal, para la mayoría de personas.</p>
       <div class="file">
         <a class="btn" data-file="exe" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar instalador</a>
-        <span class="name" data-file="exe">Terronia_1.4.0_x64-setup.exe</span>
+        <span class="name" data-file="exe">Terronia_1.4.2_x64-setup.exe</span>
       </div>
       <ol>
         <li>Abre el archivo que bajaste</li>
@@ -185,26 +185,26 @@
       </div>
 
       <div id="p-ubuntu" role="tabpanel" aria-labelledby="d-ubuntu">
-        <div class="file"><a class="btn" data-file="deb" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar .deb</a><span class="name" data-file="deb">Terronia_1.4.0_amd64.deb</span></div>
+        <div class="file"><a class="btn" data-file="deb" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar .deb</a><span class="name" data-file="deb">Terronia_1.4.2_amd64.deb</span></div>
         <p style="margin-top:1rem">Abre una terminal en la carpeta de descargas e instala Java y Terronia:</p>
-        <div class="term" data-cmd="sudo apt install openjdk-21-jre ./{deb}">sudo apt install openjdk-21-jre ./Terronia_1.4.0_amd64.deb</div>
+        <div class="term" data-cmd="sudo apt install openjdk-21-jre ./{deb}">sudo apt install openjdk-21-jre ./Terronia_1.4.2_amd64.deb</div>
         <p style="margin-top:1rem">También puedes abrir el archivo con doble clic desde el gestor de software. Te avisa cuando haya una versión nueva.</p>
       </div>
       <div id="p-fedora" role="tabpanel" aria-labelledby="d-fedora" hidden>
-        <div class="file"><a class="btn" data-file="rpm" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar .rpm</a><span class="name" data-file="rpm">Terronia-1.4.0-1.x86_64.rpm</span></div>
-        <div class="term" data-cmd="sudo dnf install java-21-openjdk ./{rpm}">sudo dnf install java-21-openjdk ./Terronia-1.4.0-1.x86_64.rpm</div>
+        <div class="file"><a class="btn" data-file="rpm" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar .rpm</a><span class="name" data-file="rpm">Terronia-1.4.2-1.x86_64.rpm</span></div>
+        <div class="term" data-cmd="sudo dnf install java-21-openjdk ./{rpm}">sudo dnf install java-21-openjdk ./Terronia-1.4.2-1.x86_64.rpm</div>
       </div>
       <div id="p-suse" role="tabpanel" aria-labelledby="d-suse" hidden>
-        <div class="file"><a class="btn" data-file="rpm" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar .rpm</a><span class="name" data-file="rpm">Terronia-1.4.0-1.x86_64.rpm</span></div>
-        <div class="term" data-cmd="sudo zypper install java-21-openjdk ./{rpm}">sudo zypper install java-21-openjdk ./Terronia-1.4.0-1.x86_64.rpm</div>
+        <div class="file"><a class="btn" data-file="rpm" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar .rpm</a><span class="name" data-file="rpm">Terronia-1.4.2-1.x86_64.rpm</span></div>
+        <div class="term" data-cmd="sudo zypper install java-21-openjdk ./{rpm}">sudo zypper install java-21-openjdk ./Terronia-1.4.2-1.x86_64.rpm</div>
       </div>
       <div id="p-other" role="tabpanel" aria-labelledby="d-other" hidden>
         <p style="margin-top:1rem">El AppImage funciona en casi cualquier distro y se actualiza solo.</p>
-        <div class="file"><a class="btn" data-file="appimage" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar AppImage</a><span class="name" data-file="appimage">Terronia_1.4.0_amd64.AppImage</span></div>
+        <div class="file"><a class="btn" data-file="appimage" href="https://github.com/santi1303ss/Terronia/releases/latest">Descargar AppImage</a><span class="name" data-file="appimage">Terronia_1.4.2_amd64.AppImage</span></div>
         <p style="margin-top:1rem">En Arch y Manjaro instala Java así, en otras usa su paquete de Java 21:</p>
         <div class="term" data-cmd="sudo pacman -S jre21-openjdk">sudo pacman -S jre21-openjdk</div>
         <p style="margin-top:1rem">Luego dale permiso y ábrelo:</p>
-        <div class="term" data-cmd="chmod +x {appimage} &amp;&amp; ./{appimage}">chmod +x Terronia_1.4.0_amd64.AppImage &amp;&amp; ./Terronia_1.4.0_amd64.AppImage</div>
+        <div class="term" data-cmd="chmod +x {appimage} &amp;&amp; ./{appimage}">chmod +x Terronia_1.4.2_amd64.AppImage &amp;&amp; ./Terronia_1.4.2_amd64.AppImage</div>
       </div>
       <div id="p-server" role="tabpanel" aria-labelledby="d-server" hidden>
         <p style="margin-top:1rem">Para un PC sin pantalla, como uno con Ubuntu Server. Es la misma app, se maneja desde el navegador de otro PC.</p>
@@ -227,20 +227,18 @@
         <p class="lede">Cada versión llega sola a tu app.</p>
       </div>
       <article class="release">
+        <header><h3>Versión 1.4.2</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
+        <ul>
+          <li>El launcher ya viene encendido para todos</li>
+          <li>La guía sale solo la primera vez, ya no en cada actualización</li>
+          <li>Nuevo logro, Ayuda divina, quien ya tenía Acceso anticipado lo conserva</li>
+        </ul>
+      </article>
+      <article class="release">
         <header><h3>Versión 1.4.0</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
         <ul>
           <li>MineServer ahora se llama Terronia, todo lo tuyo sigue igual</li>
           <li>La música se desvanece mientras juegas y vuelve donde quedó</li>
-        </ul>
-      </article>
-      <article class="release">
-        <header><h3>Versión 0.3.0</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
-          <li>Tienda de mods en servidores igual a la del launcher, con lo que necesita cada mod</li>
-          <li>32 logros en un árbol de habilidades</li>
-          <li>Tu propia música de fondo y modo DJ</li>
-          <li>Ajustes de Simple Voice Chat en cada mundo</li>
-          <li>La dirección del túnel junto a la de tu PC, lista para copiar</li>
         </ul>
       </article>
       <a class="more" href="novedades.html">Ver todas las novedades</a>
@@ -252,7 +250,6 @@
       </div>
       <ul class="roadmap">
         <li><h3>Tienda más rápida <span class="state">En camino</span></h3><p>Los mods que ya viste abren al instante y las búsquedas repetidas no esperan.</p></li>
-        <li><h3>Launcher estable <span class="state">En camino</span></h3><p>El launcher deja de ser beta y queda activo para todos.</p></li>
         <li><h3>Copias de seguridad <span class="state idea">Idea</span></h3><p>Guardar tus mundos con un clic y volver atrás si algo sale mal.</p></li>
         <li><h3>Terronia para Mac <span class="state idea">Idea</span></h3><p>La misma app en macOS.</p></li>
       </ul>
@@ -299,7 +296,7 @@
       <details><summary>¿Cómo juegan mis amigos en mi servidor?</summary><div><p>En la misma red entran con la IP de tu PC. Desde otras casas, Terronia crea un túnel gratis y te da una dirección para compartir, sin abrir puertos del router.</p></div></details>
       <details><summary>¿Puedo poner mods?</summary><div><p>Sí. Con Fabric, Forge o NeoForge usas la tienda de mods incorporada: buscas, instalas con un clic y te avisa si un mod necesita otro.</p></div></details>
       <details><summary>¿Qué necesito?</summary><div><p>Un PC con Windows 10, Windows 11 o Linux y Java 21. Para unos pocos amigos alcanzan 4 GB de memoria libres, con muchos mods mejor 6 u 8 GB.</p></div></details>
-      <details><summary>¿Incluye un launcher de Minecraft?</summary><div><p>Sí, en beta. Actívalo en Ajustes, crea instancias con su versión y sus mods, elige tu skin y capa y juega desde la misma app.</p></div></details>
+      <details><summary>¿Incluye un launcher de Minecraft?</summary><div><p>Sí, viene activado, todavía en beta. Crea instancias con su versión y sus mods, elige tu skin y capa y juega desde la misma app.</p></div></details>
       <details><summary>¿Es seguro?</summary><div><p>Terronia solo acepta conexiones desde tu propio PC, pide una sesión y comprueba cada descarga. Las actualizaciones van firmadas, así que nadie puede colar una versión falsa.</p></div></details>
       <details><summary>¿Funciona en Mac?</summary><div><p>Todavía no, está entre las ideas de lo que viene.</p></div></details>
     </div>

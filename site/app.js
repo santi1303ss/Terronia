@@ -1,7 +1,7 @@
 // Downloads that follow the latest release, the system picker, copy buttons
 // and the suggestion box. The page works without it, with version 1.5.7.
 const REPO = "santi1303ss/Terronia";
-let version = "1.5.7";
+let version = "1.6.0";
 
 const files = (v) => ({
   exe: `Terronia_${v}_x64-setup.exe`,

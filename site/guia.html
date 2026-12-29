@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guía de Terronia: cómo crear y manejar tu servidor de Minecraft</title>
+  <title>Guía de Terronia: cómo jugar y abrir tu mundo a tus amigos</title>
   <meta name="description" content="Guía paso a paso de Terronia: crear un servidor de Minecraft, mundos, consola, jugadores, tienda de mods y túneles para jugar con amigos.">
   <meta name="keywords" content="servidor minecraft, servidor de minecraft gratis, crear servidor minecraft, launcher minecraft, minecraft server, servidor minecraft con mods, minecraft java, fabric, forge, neoforge, jugar minecraft con amigos">
   <link rel="canonical" href="https://santi1303ss.github.io/Terronia/guia.html">
-  <meta name="theme-color" content="#172019">
+  <meta name="theme-color" content="#0f1115">
   <link rel="icon" href="img/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -15,16 +15,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Terronia">
-  <meta property="og:title" content="Terronia: tu servidor de Minecraft gratis, en tu PC">
-  <meta property="og:description" content="Crea y maneja servidores de Minecraft Java sin comandos. Mods con un clic, launcher incluido y túneles para jugar con amigos.">
+  <meta property="og:title" content="Terronia: crea y comparte, solo o con amigos">
+  <meta property="og:description" content="Juega a Minecraft Java con tus mods y abre tu mundo a tus amigos, todo desde la misma app.">
   <meta property="og:url" content="https://santi1303ss.github.io/Terronia/guia.html">
   <meta property="og:image" content="https://santi1303ss.github.io/Terronia/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=49">
 
   </head>
 <body>
@@ -34,92 +34,132 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Terronia</a>
     <nav aria-label="Principal">
-      <a href="./#funciones">Funciones</a>
+      <a href="./">Inicio</a>
+      <a href="funciones.html">Funciones</a>
       <a href="guia.html" aria-current="page">Guía</a>
       <a href="novedades.html">Novedades</a>
-      <a href="./#comunidad">Comunidad</a>
+      <a href="comunidad.html">Comunidad</a>
     </nav>
-    <a class="btn" href="./#descargar">Descargar</a>
+    <a class="btn" href="descargar.html">Descargar</a>
   </div>
 </header>
 
 <main id="main">
-<section class="layer birch" style="padding-bottom:2rem">
+<section class="layer birch explore">
   <div class="wrap">
     <h1>Guía de Terronia</h1>
-    <p class="lede">Cada pantalla, qué hace y cómo usarla. La app también trae una guía animada que se abre con el botón Guía.</p>
+    <div class="tabs" role="tablist" aria-label="Guía de Terronia">
+    <button type="button" role="tab" id="t-g-0" aria-controls="p-g-0" aria-selected="true">Servidores</button>
+    <button type="button" role="tab" id="t-g-1" aria-controls="p-g-1" aria-selected="false">Nuevo servidor</button>
+    <button type="button" role="tab" id="t-g-2" aria-controls="p-g-2" aria-selected="false">Mundos</button>
+    <button type="button" role="tab" id="t-g-3" aria-controls="p-g-3" aria-selected="false">Consola</button>
+    <button type="button" role="tab" id="t-g-4" aria-controls="p-g-4" aria-selected="false">Ajustes del mundo</button>
+    <button type="button" role="tab" id="t-g-5" aria-controls="p-g-5" aria-selected="false">Jugadores</button>
+    <button type="button" role="tab" id="t-g-6" aria-controls="p-g-6" aria-selected="false">Mods</button>
+    <button type="button" role="tab" id="t-g-7" aria-controls="p-g-7" aria-selected="false">Túneles</button>
+    <button type="button" role="tab" id="t-g-8" aria-controls="p-g-8" aria-selected="false">Ajustes</button>
+    </div>
   </div>
-</section>
-<section class="layer deepslate">
-  <div class="wrap doc">
-    <nav class="toc" aria-label="Secciones">
-      <a href="#servidores">Servidores</a>
-      <a href="#mundos">Mundos</a>
-      <a href="#consola">Consola</a>
-      <a href="#ajustes-del-mundo">Ajustes del mundo</a>
-      <a href="#jugadores">Jugadores</a>
-      <a href="#mods">Mods</a>
-      <a href="#túneles">Túneles</a>
-      <a href="#ajustes">Ajustes</a>
-    </nav>
-    <article class="prose">
-      <h2 id="servidores">Servidores</h2>
-      <img src="img/servidores.webp" width="1440" height="900" loading="lazy" alt="Servidores">
-      <p>Un servidor es una versión de Minecraft con su motor. Cada tarjeta muestra si está encendido, el mundo elegido y la memoria.</p>
-      <p>Para crear uno toca <strong>Nuevo servidor</strong>:</p>
-      <img src="img/nuevo-servidor.webp" width="1440" height="900" loading="lazy" alt="Nuevo servidor">
-      <ul><li><strong>Nombre</strong>: el que quieras</li><li><strong>Motor</strong>: Vanilla es Minecraft sin cambios, Fabric, Forge y NeoForge admiten mods</li><li><strong>Versión de Minecraft</strong>: la misma que usan tú y tus amigos</li><li><strong>Memoria</strong>: 4GB alcanza para unos pocos amigos, con muchos mods sube a 6GB u 8GB</li><li><strong>Avanzado</strong>: elegir otro Java o agregar opciones de Java, casi nunca hace falta</li></ul>
-      <h2 id="mundos">Mundos</h2>
-      <img src="img/mundos.webp" width="1440" height="900" loading="lazy" alt="Mundos">
-      <p>Cada servidor puede tener varios mundos, pero solo uno funciona a la vez. Toca <strong>Nuevo mundo</strong>, ponle nombre, modo de juego, dificultad y puerto. Si tienes túneles de playit, el puerto se elige de una lista con sus nombres.</p>
+  <div class="item" id="p-g-0" role="tabpanel" aria-labelledby="t-g-0">
+    <div class="text"><h3>Servidores</h3>
+<p>Un servidor es una versión de Minecraft con su motor. Cada tarjeta muestra si está encendido, el mundo elegido y la memoria.</p></div>
+    <div class="stage"><img src="img/servidores.webp?v=16" width="1360" height="623" loading="lazy" alt="Servidores"></div>
+  </div>
+  <div class="item" id="p-g-1" role="tabpanel" aria-labelledby="t-g-1">
+    <div class="text"><h3>Nuevo servidor</h3>
+<p>Para crear uno toca <strong>Nuevo servidor</strong>:</p>
+      
+      <ul><li><strong>Nombre</strong>: el que quieras</li><li><strong>Motor</strong>: Vanilla es Minecraft sin cambios, Fabric, Forge y NeoForge admiten mods</li><li><strong>Versión de Minecraft</strong>: la misma que usan tú y tus amigos</li><li><strong>Memoria</strong>: 4GB alcanza para unos pocos amigos, con muchos mods sube a 6GB u 8GB</li><li><strong>Avanzado</strong>: elegir otro Java o agregar opciones de Java, casi nunca hace falta</li></ul></div>
+    <div class="stage"><img src="img/nuevo-servidor.webp?v=16" width="1360" height="623" loading="lazy" alt="Nuevo servidor"></div>
+  </div>
+  <div class="item" id="p-g-2" role="tabpanel" aria-labelledby="t-g-2">
+    <div class="text"><h3>Mundos</h3>
+<p>Cada servidor puede tener varios mundos, pero solo uno funciona a la vez. Toca <strong>Nuevo mundo</strong>, ponle nombre, modo de juego, dificultad y puerto. Si tienes túneles de playit, el puerto se elige de una lista con sus nombres.</p>
       <ul><li><strong>Activo</strong>: el mundo está encendido y se puede entrar</li><li><strong>Elegido</strong>: es el que arranca cuando enciendes el servidor</li><li><strong>Elegir</strong>: cambia el mundo que arranca</li></ul>
-      <p>La primera vez Terronia descarga el servidor de Minecraft, tarda un par de minutos.</p>
-      <h2 id="consola">Consola</h2>
-      <img src="img/consola.webp" width="1440" height="900" loading="lazy" alt="Consola">
-      <p>Lo que dice el servidor en vivo. Abajo puedes escribir comandos, sin la <code>/</code>:</p>
+      <p>La primera vez Terronia descarga el servidor de Minecraft, tarda un par de minutos.</p></div>
+    <div class="stage"><img src="img/mundos.webp?v=16" width="1360" height="623" loading="lazy" alt="Mundos"></div>
+  </div>
+  <div class="item" id="p-g-3" role="tabpanel" aria-labelledby="t-g-3">
+    <div class="text"><h3>Consola</h3>
+<p>Lo que dice el servidor en vivo. Abajo puedes escribir comandos, sin la <code>/</code>:</p>
       <ul><li><code>say hola a todos</code></li><li><code>time set day</code></li><li><code>gamemode creative TuNombre</code>, la consola no es un jugador, así que siempre pon el nombre</li><li><code>stop</code> apaga el servidor guardando el mundo</li></ul>
-      <p><strong>Encender servidor</strong> arranca el mundo elegido. Copia la dirección que sale debajo del nombre para entrar desde Minecraft.</p>
-      <h2 id="ajustes-del-mundo">Ajustes del mundo</h2>
-      <img src="img/ajustes-mundo.webp" width="1440" height="900" loading="lazy" alt="Ajustes del mundo">
-      <p>Cuatro secciones que se abren y cierran tocándolas, y recuerdan cómo las dejaste:</p>
+      <p><strong>Encender servidor</strong> arranca el mundo elegido. Copia la dirección que sale debajo del nombre para entrar desde Minecraft.</p></div>
+    <div class="stage"><img src="img/consola.webp?v=16" width="1360" height="623" loading="lazy" alt="Consola"></div>
+  </div>
+  <div class="item" id="p-g-4" role="tabpanel" aria-labelledby="t-g-4">
+    <div class="text"><h3>Ajustes del mundo</h3>
+<p>Cuatro secciones que se abren y cierran tocándolas, y recuerdan cómo las dejaste:</p>
       <ul><li><strong>Lista de servidores</strong>: la imagen y el mensaje que ven los jugadores en Multijugador. Escribe el mensaje directo en la tarjeta. Cualquier imagen sirve, se recorta sola</li><li><strong>Jugabilidad</strong>: modo, dificultad, extremo, daño entre jugadores, monstruos, Nether, volar, bloques de comandos</li><li><strong>Jugadores y acceso</strong>: máximo de jugadores, lista blanca, modo online</li><li><strong>Red y rendimiento</strong>: puerto, distancia de visión, chat de voz</li></ul>
-      <p>Toca <strong>Guardar</strong> cuando termines. Si el mundo está encendido, algunos cambios se ven al reiniciarlo.</p>
-      <h2 id="jugadores">Jugadores</h2>
-      <img src="img/jugadores.webp" width="1440" height="900" loading="lazy" alt="Jugadores">
-      <ul><li><strong>Lista blanca</strong>: con el interruptor encendido solo entran los que estén en la lista</li><li><strong>Operadores</strong>: pueden usar comandos dentro del juego</li></ul>
-      <p>Escribe el nombre exacto de Minecraft y toca Agregar. Si el mundo está encendido se aplica al instante.</p>
-      <h2 id="mods">Mods</h2>
-      <img src="img/tienda.webp" width="1440" height="900" loading="lazy" alt="Mods">
-      <p>Solo aparece en servidores Fabric, Forge y NeoForge. A la izquierda está la tienda con los mods que funcionan con tu motor y versión: busca, ordena y toca <strong>Instalar</strong>. Si un mod necesita otro, Terronia te avisa y lo instalas con un clic.</p>
+      <p>Toca <strong>Guardar</strong> cuando termines. Si el mundo está encendido, algunos cambios se ven al reiniciarlo.</p></div>
+    <div class="stage"><img src="img/ajustes-mundo.webp?v=16" width="1360" height="623" loading="lazy" alt="Ajustes del mundo"></div>
+  </div>
+  <div class="item" id="p-g-5" role="tabpanel" aria-labelledby="t-g-5">
+    <div class="text"><h3>Jugadores</h3>
+<ul><li><strong>Lista blanca</strong>: con el interruptor encendido solo entran los que estén en la lista</li><li><strong>Operadores</strong>: pueden usar comandos dentro del juego</li></ul>
+      <p>Escribe el nombre exacto de Minecraft y toca Agregar. Si el mundo está encendido se aplica al instante.</p></div>
+    <div class="stage"><img src="img/jugadores.webp?v=16" width="1360" height="623" loading="lazy" alt="Jugadores"></div>
+  </div>
+  <div class="item" id="p-g-6" role="tabpanel" aria-labelledby="t-g-6">
+    <div class="text"><h3>Mods</h3>
+<p>Solo aparece en servidores Fabric, Forge y NeoForge. A la izquierda está la tienda con los mods que funcionan con tu motor y versión: busca, ordena y toca <strong>Instalar</strong>. Si un mod necesita otro, Terronia te avisa y lo instalas con un clic.</p>
       <p>A la derecha están los mods instalados en el mundo:</p>
       <ul><li>El interruptor los activa o desactiva sin borrarlos</li><li>La X los quita</li><li>Los botones de arriba cambian entre lista y cuadrícula, y el de las esquinas agranda la sección</li><li>La carpeta abre la carpeta de mods para poner archivos a mano</li><li>El enlace agrega un mod desde un enlace de descarga</li></ul>
       <p>Al tocar un mod ves su descripción, sus imágenes y los mods que necesita. Los cambios se aplican la próxima vez que inicies el servidor.</p>
-      <p>Los mods que solo cambian lo que ves, como shaders o minimapas, también van en el Minecraft de cada jugador.</p>
-      <h2 id="túneles">Túneles</h2>
-      <img src="img/tuneles.webp" width="1440" height="900" loading="lazy" alt="Túneles">
-      <p>Para que tus amigos entren desde fuera de tu casa sin tocar el router, Terronia usa <a href="https://playit.gg">playit.gg</a>, que es gratis.</p>
-      <p>1. En <strong>Ajustes de servidores</strong>, toca <strong>Descargar playit</strong>, o <strong>Buscar playit</strong> si ya lo tienes 2. En Túneles toca <strong>Encender playit</strong> y vincula tu cuenta la primera vez 3. En playit.gg crea un túnel <strong>Minecraft Java</strong> que apunte al puerto de tu mundo 4. Toca <strong>Actualizar túneles</strong> y <strong>Usar para Minecraft</strong> 5. Pasa esa dirección a tus amigos, la escriben en Multijugador</p>
-      <p>Si usas un mod de chat de voz como Simple Voice Chat, crea también un túnel <strong>UDP</strong> con su puerto y toca <strong>Usar para chat de voz</strong>. <strong>Comprobar</strong> dice si cada dirección funciona.</p>
-      <h2 id="ajustes">Ajustes</h2>
-      <img src="img/ajustes.webp" width="1440" height="900" loading="lazy" alt="Ajustes">
-      <ul><li><strong>Tema</strong>: Sistema, Deepslate, Birch, Nether o End</li><li><strong>Preferencias</strong>: idioma, tamaño de letra, animaciones, más contraste, sonidos y música</li><li><strong>Ajustes de servidores</strong>: dónde se guardan los mundos, playit, Java y la memoria para servidores nuevos</li></ul>
-    </article>
+      <p>Los mods que solo cambian lo que ves, como shaders o minimapas, también van en el Minecraft de cada jugador.</p></div>
+    <div class="stage"><img src="img/tienda.webp?v=16" width="1360" height="623" loading="lazy" alt="Mods"></div>
+  </div>
+  <div class="item" id="p-g-7" role="tabpanel" aria-labelledby="t-g-7">
+    <div class="text"><h3>Túneles</h3>
+<p>Para que tus amigos entren desde fuera de tu casa sin tocar el router, Terronia usa <a href="https://playit.gg">playit.gg</a>, que es gratis.</p>
+      <ol>
+        <li>En <strong>Ajustes de servidores</strong>, toca <strong>Descargar playit</strong>, o <strong>Buscar playit</strong> si ya lo tienes</li>
+        <li>En Túneles toca <strong>Encender playit</strong> y vincula tu cuenta la primera vez</li>
+        <li>En playit.gg crea un túnel <strong>Minecraft Java</strong> que apunte al puerto de tu mundo</li>
+        <li>Toca <strong>Actualizar túneles</strong> y <strong>Usar para Minecraft</strong></li>
+        <li>Pasa esa dirección a tus amigos, la escriben en Multijugador</li>
+      </ol>
+      <p>Si usas un mod de chat de voz como Simple Voice Chat, crea también un túnel <strong>UDP</strong> con su puerto y toca <strong>Usar para chat de voz</strong>. <strong>Comprobar</strong> dice si cada dirección funciona.</p></div>
+    <div class="stage"><img src="img/tuneles.webp?v=16" width="1360" height="623" loading="lazy" alt="Túneles"></div>
+  </div>
+  <div class="item" id="p-g-8" role="tabpanel" aria-labelledby="t-g-8">
+    <div class="text"><h3>Ajustes</h3>
+<ul><li><strong>Tema</strong>: Sistema, Deepslate, Birch, Nether o End</li><li><strong>Preferencias</strong>: idioma, tamaño de letra, animaciones, más contraste, sonidos y música</li><li><strong>Ajustes de servidores</strong>: dónde se guardan los mundos, playit, Java y la memoria para servidores nuevos</li></ul></div>
+    <div class="stage"><img src="img/ajustes.webp?v=16" width="1360" height="623" loading="lazy" alt="Ajustes"></div>
   </div>
 </section>
 </main>
 
 <footer class="layer end foot">
   <div class="wrap">
-    <p>© 2026 Terronia, todos los derechos reservados. Terronia no está afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios. Para usar un servidor de Minecraft aceptas el <a href="https://aka.ms/MinecraftEULA" rel="noopener">EULA de Minecraft</a>.</p>
-    <nav aria-label="Pie">
-      <a href="guia.html">Guía</a>
+    <div class="about">
+      <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Terronia</a>
+      <p>Juega a Minecraft Java y ábrelo a tus amigos desde tu PC. Gratis, para Windows y Linux.</p>
+    </div>
+    <nav aria-label="Producto">
+      <h3>Producto</h3>
+      <a href="descargar.html">Descargar</a>
+      <a href="funciones.html">Funciones</a>
       <a href="novedades.html">Novedades</a>
-      <a href="https://github.com/santi1303ss/Terronia/discussions">Foro</a>
-      <a href="https://github.com/santi1303ss/Terronia">GitHub</a>
     </nav>
+    <nav aria-label="Ayuda">
+      <h3>Ayuda</h3>
+      <a href="guia.html">Guía</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="https://github.com/santi1303ss/Terronia/issues/new">Reportar un error</a>
+    </nav>
+    <nav aria-label="Proyecto">
+      <h3>Proyecto</h3>
+      <a href="https://github.com/santi1303ss/Terronia">GitHub</a>
+      <a href="https://github.com/santi1303ss/Terronia/blob/main/LICENSE">Licencia</a>
+      <a href="https://aka.ms/MinecraftEULA">EULA de Minecraft</a>
+    </nav>
+    <div class="legal">
+      <span>© 2026 Terronia. Todos los derechos reservados.</span>
+      <span>No afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios.</span>
+    </div>
   </div>
 </footer>
 
-<script src="app.js" defer></script>
+<script src="app.js?v=49" defer></script>
 </body>
 </html>

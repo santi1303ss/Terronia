@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comunidad y preguntas frecuentes de Terronia</title>
+  <meta name="description" content="Foro, sugerencias, errores y preguntas frecuentes de Terronia.">
+  <meta name="keywords" content="servidor minecraft, servidor de minecraft gratis, crear servidor minecraft, launcher minecraft, minecraft server, servidor minecraft con mods, minecraft java, fabric, forge, neoforge, jugar minecraft con amigos">
+  <link rel="canonical" href="https://santi1303ss.github.io/Terronia/comunidad.html">
+  <meta name="theme-color" content="#0f1115">
+  <link rel="icon" href="img/favicon-96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Terronia">
+  <meta property="og:title" content="Terronia: crea y comparte, solo o con amigos">
+  <meta property="og:description" content="Juega a Minecraft Java con tus mods y abre tu mundo a tus amigos, todo desde la misma app.">
+  <meta property="og:url" content="https://santi1303ss.github.io/Terronia/comunidad.html">
+  <meta property="og:image" content="https://santi1303ss.github.io/Terronia/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=49">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "¿Terronia es gratis?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Terronia es gratis, sin anuncios ni planes de pago. El servidor corre en tu PC, así que no pagas hosting." } },
+      { "@type": "Question", "name": "¿Cómo juegan mis amigos en mi servidor de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "En la misma red entran con la IP de tu PC. Desde otras casas, Terronia crea un túnel gratis y te da una dirección para compartir, sin abrir puertos del router." } },
+      { "@type": "Question", "name": "¿Puedo poner mods en mi servidor de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Con Fabric, Forge o NeoForge usas la tienda de mods incorporada: buscas, instalas con un clic y Terronia te avisa si un mod necesita otro." } },
+      { "@type": "Question", "name": "¿Qué necesito para usar Terronia?", "acceptedAnswer": { "@type": "Answer", "text": "Un PC con Windows 10, Windows 11 o Linux. Java no hace falta instalarlo, Terronia lo descarga solo. Para unos pocos amigos alcanzan 4 GB de memoria libres." } },
+      { "@type": "Question", "name": "¿Terronia incluye un launcher de Minecraft?", "acceptedAnswer": { "@type": "Answer", "text": "Sí, viene activado, todavía en beta. Creas instancias de Minecraft con su versión y sus mods, eliges tu skin y capa, y juegas desde la misma app." } }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Terronia</a>
+    <nav aria-label="Principal">
+      <a href="./">Inicio</a>
+      <a href="funciones.html">Funciones</a>
+      <a href="guia.html">Guía</a>
+      <a href="novedades.html">Novedades</a>
+      <a href="comunidad.html" aria-current="page">Comunidad</a>
+    </nav>
+    <a class="btn" href="descargar.html">Descargar</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="layer end" id="comunidad" aria-labelledby="c-title">
+  <div class="wrap">
+    <div class="head">
+      <h1 id="c-title">Comunidad</h1>
+      <p class="lede">Pregunta, cuenta qué te gustaría ver o muestra tu mundo. Necesitas una cuenta gratis de GitHub para escribir.</p>
+    </div>
+    <div class="community">
+      <form class="box" id="suggest">
+        <h3>Buzón de sugerencias</h3>
+        <p>Escribe tu idea y se abre lista para publicar en el foro.</p>
+        <label for="s-kind">Tipo</label>
+        <select id="s-kind" name="kind">
+          <option value="ideas">Sugerencia o idea</option>
+          <option value="q-a">Pregunta</option>
+          <option value="general">Otra cosa</option>
+        </select>
+        <label for="s-title">Título</label>
+        <input id="s-title" name="title" required maxlength="120" placeholder="Por ejemplo, copias de seguridad automáticas">
+        <label for="s-body">Cuéntanos más</label>
+        <textarea id="s-body" name="body" required placeholder="Qué te gustaría y para qué te serviría"></textarea>
+        <button class="btn" type="submit">Enviar al foro</button>
+      </form>
+      <div class="links">
+        <a href="https://github.com/santi1303ss/Terronia/discussions"><strong>Foro</strong><span>Preguntas, ideas y servidores de otros jugadores</span></a>
+        <a href="https://github.com/santi1303ss/Terronia/issues/new"><strong>Reportar un error</strong><span>Algo no funciona como debería</span></a>
+        <a href="guia.html"><strong>Guía</strong><span>Cada pantalla explicada con capturas</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="layer end" id="preguntas" aria-labelledby="q-title">
+  <div class="wrap">
+    <div class="head"><h2 id="q-title">Preguntas frecuentes</h2></div>
+    <div class="faq">
+      <details open><summary tabindex="-1">¿Terronia es gratis?</summary><div><p>Sí. Es gratis, sin anuncios ni planes de pago. El servidor corre en tu PC, así que no pagas hosting.</p></div></details>
+      <details open><summary tabindex="-1">¿Cómo juegan mis amigos en mi servidor?</summary><div><p>En la misma red entran con la IP de tu PC. Desde otras casas, Terronia crea un túnel gratis y te da una dirección para compartir, sin abrir puertos del router.</p></div></details>
+      <details open><summary tabindex="-1">¿Puedo poner mods?</summary><div><p>Sí. Con Fabric, Forge o NeoForge usas la tienda de mods incorporada: buscas, instalas con un clic y te avisa si un mod necesita otro.</p></div></details>
+      <details open><summary tabindex="-1">¿Qué necesito?</summary><div><p>Un PC con Windows 10, Windows 11 o Linux. Java no hace falta instalarlo, Terronia lo descarga solo. Para unos pocos amigos alcanzan 4 GB de memoria libres, con muchos mods mejor 6 u 8 GB.</p></div></details>
+      <details open><summary tabindex="-1">¿Incluye un launcher de Minecraft?</summary><div><p>Sí, viene activado, todavía en beta. Crea instancias con su versión y sus mods, elige tu skin y capa y juega desde la misma app.</p></div></details>
+      <details open><summary tabindex="-1">¿Es seguro?</summary><div><p>Terronia solo acepta conexiones desde tu propio PC, pide una sesión y comprueba cada descarga. Las actualizaciones van firmadas, así que nadie puede colar una versión falsa.</p></div></details>
+      <details open><summary tabindex="-1">¿Funciona en Mac?</summary><div><p>Todavía no. Por ahora funciona en Windows y Linux.</p></div></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="layer end foot">
+  <div class="wrap">
+    <div class="about">
+      <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Terronia</a>
+      <p>Juega a Minecraft Java y ábrelo a tus amigos desde tu PC. Gratis, para Windows y Linux.</p>
+    </div>
+    <nav aria-label="Producto">
+      <h3>Producto</h3>
+      <a href="descargar.html">Descargar</a>
+      <a href="funciones.html">Funciones</a>
+      <a href="novedades.html">Novedades</a>
+    </nav>
+    <nav aria-label="Ayuda">
+      <h3>Ayuda</h3>
+      <a href="guia.html">Guía</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="https://github.com/santi1303ss/Terronia/issues/new">Reportar un error</a>
+    </nav>
+    <nav aria-label="Proyecto">
+      <h3>Proyecto</h3>
+      <a href="https://github.com/santi1303ss/Terronia">GitHub</a>
+      <a href="https://github.com/santi1303ss/Terronia/blob/main/LICENSE">Licencia</a>
+      <a href="https://aka.ms/MinecraftEULA">EULA de Minecraft</a>
+    </nav>
+    <div class="legal">
+      <span>© 2026 Terronia. Todos los derechos reservados.</span>
+      <span>No afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js?v=49" defer></script>
+</body>
+</html>

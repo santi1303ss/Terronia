@@ -52,20 +52,18 @@ function tabs(group, onPick) {
   return pick;
 }
 
+// Linux has several files, so its buttons go to the download page.
+const linux = /Linux|X11/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
+if (linux) {
+  document.querySelectorAll("[data-os-label]").forEach((el) => (el.textContent = "Linux"));
+  document.querySelectorAll("[data-os-link]").forEach((el) => { el.removeAttribute("data-file"); el.href = "descargar.html"; });
+}
+
 const systemTabs = document.querySelector("#systems");
 if (systemTabs) {
   const pickSystem = tabs(systemTabs);
   document.querySelectorAll(".distros").forEach((g) => tabs(g));
-  const linux = /Linux|X11/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
-  if (linux) pickSystem(document.getElementById("tab-linux"));
-  document.querySelectorAll("[data-os-label]").forEach((el) => (el.textContent = linux ? "Linux" : "Windows"));
-  document.querySelectorAll("[data-os-link]").forEach((el) => {
-    if (linux) { el.removeAttribute("data-file"); el.href = "#descargar"; }
-  });
-  // Open a system from another button, such as the Linux link in the hero.
-  document.querySelectorAll("[data-show]").forEach((a) =>
-    a.addEventListener("click", () => pickSystem(document.getElementById(a.dataset.show))),
-  );
+  if (linux || location.hash === "#linux") pickSystem(document.getElementById("tab-linux"));
 }
 
 document.querySelectorAll(".term").forEach((term) => {
@@ -102,3 +100,83 @@ fetch(`https://api.github.com/repos/${REPO}/releases/latest`)
     if (tag && tag !== version) { version = tag; render(); }
   })
   .catch(() => {});
+
+// Guide and features: one topic at a time.
+document.querySelectorAll(".explore .tabs").forEach((g) => tabs(g)(g.querySelector("button")));
+
+// Features page: the chosen side swallows the screen, then its details come in.
+const split = document.querySelector(".split");
+if (split) {
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let timer;
+  const show = (animate) => {
+    const key = ["servidor", "launcher"].find((k) => location.hash === `#${k}`);
+    const wasSplit = !split.hidden;
+    clearTimeout(timer);
+    document.querySelectorAll(".view").forEach((v) => v.classList.remove("on"));
+    split.classList.toggle("open", !!key);
+    split.querySelectorAll(".half").forEach((a) => {
+      a.classList.toggle("win", a.dataset.open === key);
+      a.classList.toggle("lose", !!key && a.dataset.open !== key);
+    });
+    const done = () => {
+      split.hidden = !!key;
+      if (key) document.getElementById(key).classList.add("on");
+      scrollTo({ top: 0, behavior: "instant" });
+    };
+    if (key && wasSplit && animate && !still) timer = setTimeout(done, 800);
+    else done();
+  };
+  document.documentElement.classList.add("js");
+  addEventListener("hashchange", () => show(true));
+  document.querySelectorAll("[data-back]").forEach((a) =>
+    a.addEventListener("click", (e) => {
+      e.preventDefault();
+      history.pushState(null, "", location.pathname);
+      show(false);
+    }),
+  );
+  addEventListener("popstate", () => show(false));
+  show(false);
+}
+
+// Blocks rise into place as they reach the screen.
+if ("IntersectionObserver" in window) {
+  const seen = new IntersectionObserver((entries) => {
+    entries.filter((e) => e.isIntersecting).forEach((e, i) => {
+      e.target.style.transitionDelay = `${i * 70}ms`;
+      e.target.classList.add("in");
+      seen.unobserve(e.target);
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll(".halves li, .features > div, .steps li, .gallery figure, .release, .faq details, .links a").forEach((el) => {
+    el.classList.add("rise");
+    seen.observe(el);
+  });
+}
+
+// Arriving from a Linux button: the download page shows Linux only.
+if (systemTabs && location.hash === "#linux") {
+  systemTabs.hidden = true;
+  document.getElementById("d-title").textContent = "Descargar para Linux";
+  document.querySelector("#descargar .lede").textContent = "Elige tu distro y te mostramos el archivo justo.";
+}
+
+// Older releases come in four at a time.
+const older = document.querySelector(".versions .older");
+if (older) {
+  const rows = [...older.querySelectorAll(".past")];
+  const more = document.createElement("button");
+  more.type = "button";
+  more.className = "btn ghost load";
+  more.textContent = "Ver 4 más";
+  let shown = 0;
+  const next = () => {
+    shown += 4;
+    rows.forEach((r, i) => (r.hidden = i >= shown));
+    more.hidden = shown >= rows.length;
+  };
+  more.addEventListener("click", next);
+  older.querySelector(".list").append(more);
+  next();
+}

@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Novedades de Terronia: versiones y lo que viene</title>
-  <meta name="description" content="Novedades de Terronia, la app gratis para crear servidores de Minecraft: qué trae cada versión y lo que viene después.">
+  <title>Novedades de Terronia: todas las versiones</title>
+  <meta name="description" content="Novedades de Terronia, la app gratis para jugar a Minecraft con amigos: qué trae cada versión.">
   <meta name="keywords" content="servidor minecraft, servidor de minecraft gratis, crear servidor minecraft, launcher minecraft, minecraft server, servidor minecraft con mods, minecraft java, fabric, forge, neoforge, jugar minecraft con amigos">
   <link rel="canonical" href="https://santi1303ss.github.io/Terronia/novedades.html">
-  <meta name="theme-color" content="#172019">
+  <meta name="theme-color" content="#0f1115">
   <link rel="icon" href="img/favicon-96.png" type="image/png" sizes="96x96">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -15,16 +15,16 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="Terronia">
-  <meta property="og:title" content="Terronia: tu servidor de Minecraft gratis, en tu PC">
-  <meta property="og:description" content="Crea y maneja servidores de Minecraft Java sin comandos. Mods con un clic, launcher incluido y túneles para jugar con amigos.">
+  <meta property="og:title" content="Terronia: crea y comparte, solo o con amigos">
+  <meta property="og:description" content="Juega a Minecraft Java con tus mods y abre tu mundo a tus amigos, todo desde la misma app.">
   <meta property="og:url" content="https://santi1303ss.github.io/Terronia/novedades.html">
   <meta property="og:image" content="https://santi1303ss.github.io/Terronia/img/og.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=49">
 
   </head>
 <body>
@@ -34,12 +34,13 @@
   <div class="wrap">
     <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Terronia</a>
     <nav aria-label="Principal">
-      <a href="./#funciones">Funciones</a>
+      <a href="./">Inicio</a>
+      <a href="funciones.html">Funciones</a>
       <a href="guia.html">Guía</a>
       <a href="novedades.html" aria-current="page">Novedades</a>
-      <a href="./#comunidad">Comunidad</a>
+      <a href="comunidad.html">Comunidad</a>
     </nav>
-    <a class="btn" href="./#descargar">Descargar</a>
+    <a class="btn" href="descargar.html">Descargar</a>
   </div>
 </header>
 
@@ -47,185 +48,162 @@
 <section class="layer birch" style="padding-bottom:2rem">
   <div class="wrap">
     <h1>Novedades</h1>
-    <p class="lede">Lo que trae cada versión de Terronia y lo que viene después. La app se actualiza sola en Windows y con AppImage.</p>
+    <p class="lede">Lo que trae cada versión de Terronia. La app se actualiza sola en Windows y con AppImage.</p>
   </div>
 </section>
 <section class="layer nether">
-  <div class="wrap cols">
+  <div class="wrap versions">
     <div>
-      <h2 style="margin-bottom:1.5rem">Versiones</h2>
+      <h2>Versiones</h2>
       <article class="release" id="v1.6.1">
-        <header><h3>Versión 1.6.1</h3><time datetime="2026-12-21">21 de diciembre de 2026</time></header>
-        <ul>
+        <header><h3>Mods de Fabric en Forge y NeoForge</h3><span class="state">1.6.1</span><time datetime="2026-12-21">21 de diciembre de 2026</time></header>
+        <p class="sum">Los mods de Fabric ya se instalan bien usando sus sustitutos.</p>
+        <details class="changes"><summary>Ver cambios</summary><ul>
           <li>Arregla la instalación de mods de Fabric en Forge y NeoForge: Fabric API usa Forgified Fabric API, Sinytra Connector se agrega cuando hace falta y una dependencia sin versión para tu loader ya no cancela la instalación</li>
           <li>La lista de mods requeridos muestra los mods que de verdad se instalan en Forge y NeoForge</li>
-        </ul>
+        </ul></details>
       </article>
       <article class="release" id="v1.6.0">
-        <header><h3>Versión 1.6.0</h3><time datetime="2026-12-20">20 de diciembre de 2026</time></header>
-        <ul>
+        <header><h3>Shaders recomendados y duplicar instancias</h3><span class="state">1.6.0</span><time datetime="2026-12-20">20 de diciembre de 2026</time></header>
+        <p class="sum">Shaders según tu PC, instancias duplicables y tres logros nuevos.</p>
+        <details class="changes"><summary>Ver cambios</summary><ul>
           <li>Recomienda shaders según tu tarjeta gráfica y RAM</li>
           <li>Duplica una instancia eligiendo qué copiar: mods, configuración, opciones del juego, texturas y shaders</li>
           <li>Tres logros nuevos: Closer Look, Packed Up y Copy That</li>
           <li>Los campos de argumentos extra de la JVM ya no se autocompletan ni corrigen</li>
           <li>Flecha de desplazamiento en la página de logros</li>
           <li>La guía incluye un paso nuevo sobre mantener pulsada la tarjeta</li>
-        </ul>
+        </ul></details>
       </article>
-      <article class="release" id="v1.5.7">
-        <header><h3>Versión 1.5.7</h3><time datetime="2026-12-20">20 de diciembre de 2026</time></header>
-        <ul>
+      <details class="older">
+        <summary>Versiones anteriores (14)</summary>
+        <div class="list">
+        <details class="changes past" id="v1.5.7"><summary><span>1.5.7 · playit con un clic</span><time datetime="2026-12-20">20 de diciembre de 2026</time></summary><ul>
           <li>Instala playit desde Túneles con un clic: baja el instalador oficial, lo instala solo y lo borra al terminar, con aviso de progreso y botón para cancelar</li>
           <li>Los enlaces externos se abren en tu navegador</li>
           <li>Reconoce el Java que ya descargó Minecraft y muestra avisos más claros si no hay Java en tu PC</li>
           <li>Arrastra las filas de skins y capas favoritas en Tu rincón</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.5.6">
-        <header><h3>Versión 1.5.6</h3><time datetime="2026-12-19">19 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.6"><summary><span>1.5.6 · Compartir instancias</span><time datetime="2026-12-19">19 de diciembre de 2026</time></summary><ul>
           <li>Exporta una instancia desde Más y elige qué lleva, mods, configuración, opciones del juego, texturas y shaders</li>
           <li>Importa una instancia viendo antes lo que trae y eligiendo qué entra</li>
           <li>Carga una lista de mods en la tienda, cada mod en la versión que te sirve y sin duplicar los que ya tienes</li>
           <li>Crea una instancia para jugar en tu servidor con los mods que necesitas</li>
           <li>El servidor apaga solo los mods que son solo del juego antes de arrancar</li>
           <li>Notificación con progreso y botón para cancelar, registro del juego en vivo y mods puestos a mano con su icono</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.5.5">
-        <header><h3>Versión 1.5.5</h3><time datetime="2026-12-19">19 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.5"><summary><span>1.5.5 · Java automático</span><time datetime="2026-12-19">19 de diciembre de 2026</time></summary><ul>
           <li>Los servidores descargan Java solos si no lo tienes instalado, ya no hace falta instalarlo a mano</li>
           <li>El interruptor de la tienda ahora dice Mostrar no compatibles</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.5.4">
-        <header><h3>Versión 1.5.4</h3><time datetime="2026-12-19">19 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.4"><summary><span>1.5.4 · Mejoras en la tienda</span><time datetime="2026-12-19">19 de diciembre de 2026</time></summary><ul>
           <li>La tienda de instancias muestra también los mods de mundo que solo usa el servidor, como aldeas y estructuras</li>
           <li>Nuevo interruptor para mostrar versiones no compatibles del mismo motor, junto al orden</li>
           <li>Si un mod no está para tu versión, la tienda te dice para cuáles sí existe</li>
           <li>Ya no avisa que falta Fabric API con mods que sirven para Forge y Fabric a la vez</li>
-        </ul>
-      </article>
-      <details class="older">
-        <summary>Versiones anteriores</summary>
-      <article class="release" id="v1.5.3">
-        <header><h3>Versión 1.5.3</h3><time datetime="2026-12-19">19 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.3"><summary><span>1.5.3 · Modelo de skin</span><time datetime="2026-12-19">19 de diciembre de 2026</time></summary><ul>
           <li>Elige el modelo de tu skin, Steve o Alex, con los botones de chico y chica</li>
           <li>Quita la skin o la capa para volver a las de Minecraft</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.5.2">
-        <header><h3>Versión 1.5.2</h3><time datetime="2026-12-19">19 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.2"><summary><span>1.5.2 · Música y tienda más rápida</span><time datetime="2026-12-19">19 de diciembre de 2026</time></summary><ul>
           <li>Cuando cambia la canción aparece un aviso con un disco y su nombre</li>
           <li>Nueva opción para que la música se pause al minimizar Terronia</li>
           <li>La tienda abre al instante las búsquedas y los mods que ya viste</li>
           <li>Al volver de un mod la tienda sigue donde la dejaste, y el botón atrás del mouse vuelve dentro de la tienda</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.5.1">
-        <header><h3>Versión 1.5.1</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.1"><summary><span>1.5.1 · Búsqueda más lista</span><time datetime="2026-12-18">18 de diciembre de 2026</time></summary><ul>
           <li>La tienda encuentra mods aunque escribas mal el nombre</li>
           <li>Fabric API para Forge ya cuenta como Fabric API, y si falta te ofrece el correcto</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.5.0">
-        <header><h3>Versión 1.5.0</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.5.0"><summary><span>1.5.0 · Temas de Navidad</span><time datetime="2026-12-18">18 de diciembre de 2026</time></summary><ul>
           <li>Temas de Navidad, Nochebuena y Nevada, con nieve que cae</li>
           <li>Cinco temas nuevos que aparecen al completar cada grupo de logros</li>
           <li>Las skins y capas favoritas pasan solas en un carrusel</li>
           <li>La ventana de cuenta se cierra sola al entrar con tu nombre</li>
           <li>La música sigue donde iba al subir el volumen desde cero</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.4.2">
-        <header><h3>Versión 1.4.2</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.4.2"><summary><span>1.4.2 · Launcher para todos</span><time datetime="2026-12-18">18 de diciembre de 2026</time></summary><ul>
           <li>El launcher ya viene encendido para todos</li>
           <li>La guía sale solo la primera vez, ya no en cada actualización</li>
           <li>Nuevo logro, Ayuda divina, quien ya tenía Acceso anticipado lo conserva</li>
           <li>Preferencias más ordenada</li>
-        </ul>
-      </article>
-      <article class="release" id="v1.4.0">
-        <header><h3>Versión 1.4.0</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v1.4.0"><summary><span>1.4.0 · Ahora es Terronia</span><time datetime="2026-12-18">18 de diciembre de 2026</time></summary><ul>
           <li>MineServer ahora se llama Terronia</li>
           <li>Tus mundos, ajustes, cuentas, logros y canciones siguen igual</li>
           <li>En Windows la versión vieja se reemplaza sola al actualizar</li>
-        </ul>
-      </article>
-      <article class="release" id="v0.3.1">
-        <header><h3>Versión 0.3.1</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v0.3.1"><summary><span>0.3.1 · Música y launcher</span><time datetime="2026-12-18">18 de diciembre de 2026</time></summary><ul>
           <li>La música se desvanece al abrir el juego desde el launcher y vuelve donde quedó al cerrarlo</li>
           <li>Nueva opción para que la música siga sonando mientras juegas</li>
           <li>La lista de versiones usa el estilo de la app</li>
           <li>El botón Salir ya no se sale de la tarjeta del juego</li>
-        </ul>
-      </article>
-      <article class="release" id="v0.3.0">
-        <header><h3>Versión 0.3.0</h3><time datetime="2026-12-18">18 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v0.3.0"><summary><span>0.3.0 · Logros y música propia</span><time datetime="2026-12-18">18 de diciembre de 2026</time></summary><ul>
           <li>Los servidores usan la misma tienda de mods del launcher: lo instalado al lado, vistas en cuadrícula y maximizar</li>
           <li>Cada mod muestra qué otros necesita, su descripción y sus imágenes, y la app avisa si falta alguno</li>
-          <li>32 logros en un árbol de habilidades, con la fecha en que los ganaste y un sonido. Algunos son secretos</li>
+          <li>35 logros en un árbol de habilidades, con la fecha en que los ganaste y un sonido. Algunos son secretos</li>
           <li>Tu propia música de fondo desde Documentos, Terronia, Music, con modo DJ</li>
           <li>Ajustes de Simple Voice Chat en cada mundo que tenga el mod</li>
           <li>La dirección del túnel aparece junto a la de tu PC para copiarla</li>
           <li>El panel lateral se puede plegar</li>
           <li>Los errores salen en español cuando la app está en español</li>
-        </ul>
-      </article>
-      <article class="release" id="v0.2.1">
-        <header><h3>Versión 0.2.1</h3><time datetime="2026-12-17">17 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v0.2.1"><summary><span>0.2.1 · Guía paso a paso</span><time datetime="2026-12-17">17 de diciembre de 2026</time></summary><ul>
           <li>Botón Guía: un recorrido animado para crear tu primer servidor y configurar los túneles</li>
           <li>Mensajes claros cuando falta el programa de túneles o no responde</li>
           <li>Si lo moviste o reinstalaste, Terronia lo vuelve a encontrar solo</li>
-        </ul>
-      </article>
-      <article class="release" id="v0.2.0">
-        <header><h3>Versión 0.2.0</h3><time datetime="2026-12-16">16 de diciembre de 2026</time></header>
-        <ul>
+        </ul></details>
+        <details class="changes past" id="v0.2.0"><summary><span>0.2.0 · Primera versión</span><time datetime="2026-12-16">16 de diciembre de 2026</time></summary><ul>
           <li>Primera versión pública para Windows y Linux</li>
           <li>Servidores Vanilla, Fabric, Forge y NeoForge con varios mundos</li>
           <li>Tienda de mods, consola, jugadores y túneles</li>
           <li>Actualizaciones automáticas firmadas</li>
-        </ul>
-      </article>
+        </ul></details>
+        </div>
       </details>
-      <a class="more" href="https://github.com/santi1303ss/Terronia/releases">Archivos de cada versión</a>
     </div>
-    <div>
-      <h2 style="margin-bottom:1.5rem">Lo que viene</h2>
-      <ul class="roadmap">
-        <li><h3>Copias de seguridad <span class="state idea">Idea</span></h3><p>Guardar tus mundos con un clic y volver atrás si algo sale mal.</p></li>
-        <li><h3>Terronia para Mac <span class="state idea">Idea</span></h3><p>La misma app en macOS.</p></li>
-      </ul>
-      <p class="more"><a href="./#comunidad">Propón una idea en el buzón</a></p>
-    </div>
+    <aside class="soon">
+      <h2>Próximamente</h2>
+      <article class="release"><h3>Copias de seguridad</h3><p>Guardar tus mundos con un clic y volver atrás si algo sale mal.</p></article>
+      <article class="release"><h3>Amigos en la app</h3><p>Agrega a tus amigos, mira quién está jugando e invítalos a tu mundo.</p></article>
+    </aside>
   </div>
 </section>
 </main>
 
 <footer class="layer end foot">
   <div class="wrap">
-    <p>© 2026 Terronia, todos los derechos reservados. Terronia no está afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios. Para usar un servidor de Minecraft aceptas el <a href="https://aka.ms/MinecraftEULA" rel="noopener">EULA de Minecraft</a>.</p>
-    <nav aria-label="Pie">
-      <a href="guia.html">Guía</a>
+    <div class="about">
+      <a class="brand" href="./"><img src="img/icon.png" alt="" width="32" height="32">Terronia</a>
+      <p>Juega a Minecraft Java y ábrelo a tus amigos desde tu PC. Gratis, para Windows y Linux.</p>
+    </div>
+    <nav aria-label="Producto">
+      <h3>Producto</h3>
+      <a href="descargar.html">Descargar</a>
+      <a href="funciones.html">Funciones</a>
       <a href="novedades.html">Novedades</a>
-      <a href="https://github.com/santi1303ss/Terronia/discussions">Foro</a>
-      <a href="https://github.com/santi1303ss/Terronia">GitHub</a>
     </nav>
+    <nav aria-label="Ayuda">
+      <h3>Ayuda</h3>
+      <a href="guia.html">Guía</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="https://github.com/santi1303ss/Terronia/issues/new">Reportar un error</a>
+    </nav>
+    <nav aria-label="Proyecto">
+      <h3>Proyecto</h3>
+      <a href="https://github.com/santi1303ss/Terronia">GitHub</a>
+      <a href="https://github.com/santi1303ss/Terronia/blob/main/LICENSE">Licencia</a>
+      <a href="https://aka.ms/MinecraftEULA">EULA de Minecraft</a>
+    </nav>
+    <div class="legal">
+      <span>© 2026 Terronia. Todos los derechos reservados.</span>
+      <span>No afiliado a Mojang ni a Microsoft. Minecraft es una marca de Mojang Studios.</span>
+    </div>
   </div>
 </footer>
 
-<script src="app.js" defer></script>
+<script src="app.js?v=49" defer></script>
 </body>
 </html>

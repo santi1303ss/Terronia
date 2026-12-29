@@ -150,6 +150,7 @@ if ("IntersectionObserver" in window) {
     });
   }, { threshold: 0.15 });
   document.querySelectorAll(".halves li, .features > div, .steps li, .gallery figure, .release, .faq details, .links a").forEach((el) => {
+    if (el.closest(".view")) return;
     el.classList.add("rise");
     seen.observe(el);
   });
@@ -180,3 +181,35 @@ if (older) {
   older.querySelector(".list").append(more);
   next();
 }
+
+// Feature details appear as you scroll, both down and up.
+if ("IntersectionObserver" in window) {
+  const reveal = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      // Remember which side it left from, so it comes back from there.
+      if (!e.isIntersecting) e.target.classList.toggle("above", e.boundingClientRect.top < 0);
+      e.target.classList.toggle("in", e.isIntersecting);
+    });
+  }, { rootMargin: "-6% 0px" });
+  document.querySelectorAll(".view .row, .view .features > div, .view .end").forEach((el) => {
+    el.classList.add("reveal");
+    reveal.observe(el);
+  });
+}
+
+// Small screens: tap a capture to see it big and drag across it.
+const small = matchMedia("(max-width: 979px)");
+document.addEventListener("click", (e) => {
+  const img = e.target.closest(".row img, .stage img, .home .shot img");
+  if (!img || !small.matches) return;
+  const box = document.createElement("dialog");
+  box.className = "zoom";
+  box.innerHTML = '<button type="button">Cerrar</button><div></div>';
+  const big = img.cloneNode();
+  big.removeAttribute("loading");
+  box.lastChild.append(big);
+  box.firstChild.addEventListener("click", () => box.close());
+  box.addEventListener("close", () => box.remove());
+  document.body.append(box);
+  box.showModal();
+});

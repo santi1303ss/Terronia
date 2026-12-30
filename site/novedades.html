@@ -55,6 +55,14 @@
   <div class="wrap versions">
     <div>
       <h2>Versiones</h2>
+      <article class="release" id="v1.7.1">
+        <header><h3>Descargas de Forge con respaldo</h3><span class="state">1.7.1</span><time datetime="2026-12-30">30 de diciembre de 2026</time></header>
+        <p class="sum">Forge y NeoForge tienen un segundo sitio de descarga.</p>
+        <details class="changes"><summary>Ver cambios</summary><ul>
+          <li>Si falla la descarga del instalador de Forge o NeoForge, se reintenta y después se usa un espejo, comprobando el archivo</li>
+          <li>Los campos de texto ya no muestran lo que escribiste antes</li>
+        </ul></details>
+      </article>
       <article class="release" id="v1.7.0">
         <header><h3>Skins compartidas, versiones de loader y mascotas</h3><span class="state">1.7.0</span><time datetime="2026-12-29">29 de diciembre de 2026</time></header>
         <p class="sum">Tus amigos ven tu skin, eliges la versión de Forge o Fabric y los temas tienen mascota.</p>
@@ -67,17 +75,13 @@
           <li>Mascotas en los temas que se ganan con logros: pasean, saludan, hacen gracias si las tocas y se apartan cuando necesitas el espacio</li>
         </ul></details>
       </article>
-      <article class="release" id="v1.6.1">
-        <header><h3>Mods de Fabric en Forge y NeoForge</h3><span class="state">1.6.1</span><time datetime="2026-12-21">21 de diciembre de 2026</time></header>
-        <p class="sum">Los mods de Fabric ya se instalan bien usando sus sustitutos.</p>
-        <details class="changes"><summary>Ver cambios</summary><ul>
+      <details class="older">
+        <summary>Versiones anteriores (16)</summary>
+        <div class="list">
+        <details class="changes past" id="v1.6.1"><summary><span>1.6.1 · Mods de Fabric en Forge</span><time datetime="2026-12-21">21 de diciembre de 2026</time></summary><ul>
           <li>Arregla la instalación de mods de Fabric en Forge y NeoForge: Fabric API usa Forgified Fabric API, Sinytra Connector se agrega cuando hace falta y una dependencia sin versión para tu loader ya no cancela la instalación</li>
           <li>La lista de mods requeridos muestra los mods que de verdad se instalan en Forge y NeoForge</li>
         </ul></details>
-      </article>
-      <details class="older">
-        <summary>Versiones anteriores (15)</summary>
-        <div class="list">
         <details class="changes past" id="v1.6.0"><summary><span>1.6.0 · Shaders y duplicar instancias</span><time datetime="2026-12-20">20 de diciembre de 2026</time></summary><ul>
           <li>Recomienda shaders según tu tarjeta gráfica y RAM</li>
           <li>Duplica una instancia eligiendo qué copiar: mods, configuración, opciones del juego, texturas y shaders</li>
@@ -212,6 +216,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=52" defer></script>
+<script src="app.js?v=53" defer></script>
 </body>
 </html>
